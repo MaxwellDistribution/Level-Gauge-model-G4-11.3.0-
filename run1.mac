@@ -1,0 +1,31 @@
+## Particle type, position, energy...
+/gps/particle gamma
+#/gps/number 1
+/oil/level 500
+/foam/level 1
+#/tracking/verbose 1
+#/gps/pos/centre -425 0 100 cm
+#/gps/pos/centre 442.9 0 92 cm
+/gps/pos/centre 425 0 94 cm
+/gps/energy 662 keV
+/gps/ang/type iso
+/random/setSeeds 5 5
+#/random/setSavingFlag 1 
+#/random/setSeeds 1309865605 1309865605
+#/gps/ang/minphi 177. degree
+#/gps/ang/maxphi 183. degree
+#/gps/ang/maxtheta 90 degree
+#/gps/ang/mintheta 45 degree
+#/process/inactivate Cerenkov
+## Number of events to run
+/run/initialize
+/run/beamOn 10
+
+#scintillator test:
+#/gps/particle gamma
+#/gps/pos/centre 425 0 99 cm
+#/gps/energy 10 keV
+#/gps/ang/type iso
+#/gps/direction 0 0 1
+#/process/inactivate Cerenkov
+#/tracking/verbose 1
