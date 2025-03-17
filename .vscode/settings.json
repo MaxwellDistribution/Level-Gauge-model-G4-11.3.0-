@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "rbuf": "cpp",
+        "buffer": "cpp"
+    }
+}

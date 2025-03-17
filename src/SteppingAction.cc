@@ -36,7 +36,7 @@ void SteppingAction::UserSteppingAction(const G4Step* aStep)
 	const G4String currentPhysicalName
     = aStep->GetPreStepPoint()->GetPhysicalVolume()->GetName();
     //cout << currentPhysicalName <<endl;
-	 G4ThreeVector posPhoton = aStep->GetPreStepPoint()->GetPosition();
+	G4ThreeVector posPhoton = aStep->GetPreStepPoint()->GetPosition();
 
 	G4int evt = G4RunManager::GetRunManager()->GetCurrentEvent()->GetEventID();
 

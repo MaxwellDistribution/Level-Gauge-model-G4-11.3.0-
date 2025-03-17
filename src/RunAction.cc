@@ -110,11 +110,11 @@ void RunAction::BeginOfRunAction(const G4Run*)
 	  //
 	  ifstream myfile;
 	  G4String a;
-      myfile.open("../data/number.txt");
+      myfile.open("data/number.txt");
       myfile >> a;
      // cout << a;
       myfile.close();
-	  G4String fileName = "../data/Edep_";
+	  G4String fileName = "data/Edep_";
 	  fileName+=a;
 	  fileName+=".root";
 	  analysisManager->OpenFile(fileName);

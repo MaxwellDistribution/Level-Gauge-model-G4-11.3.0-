@@ -61,7 +61,7 @@ void EventAction::EndOfEventAction(const G4Event* evt)
 
 	  // fill ntuple
 	  analysisManager->FillNtupleDColumn(0, 0, EdepInCrystal);
-	 analysisManager->FillNtupleDColumn(0, 1, nAbsPhotons);
+	  analysisManager->FillNtupleDColumn(0, 1, nAbsPhotons);
 
 	  analysisManager->AddNtupleRow(0);
 

@@ -159,19 +159,17 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 	//------------------------------------------------------
 
 
+	const G4int num_for_si = 5;
 
-
-	G4int num_for_si = 5;
-	G4double PhotonEnergy1[num_for_si] = {2.0*eV,3.3*eV,4.1*eV,4.8*eV, 7.0*eV};
-	G4double SiliconRefractionIndex[num_for_si] = {3.96,6.7,5.02, 1.68, 1.47};
-
-	G4double SiliconAbsorptionLength[num_for_si] = {1.0E-8*m,1.0E-8*m,1.0E-8*m,1.0E-8*m,1.0E-8*m};
+	G4double PhotonEnergy1[num_for_si] = {2.0*eV, 3.3*eV, 4.1*eV, 4.8*eV, 7.0*eV};
+	G4double SiliconRefractionIndex[num_for_si] = {3.96, 6.7, 5.02, 1.68, 1.47};
+	G4double SiliconAbsorptionLength[num_for_si] = {1.0E-8*m, 1.0E-8*m, 1.0E-8*m, 1.0E-8*m, 1.0E-8*m};
 
 	G4MaterialPropertiesTable* SiliconMPT = new G4MaterialPropertiesTable();
 
-	SiliconMPT->AddProperty("RINDEX",PhotonEnergy1,SiliconRefractionIndex,
+	SiliconMPT->AddProperty("RINDEX", PhotonEnergy1, SiliconRefractionIndex,
 						   2);
-	SiliconMPT->AddProperty("ABSLENGTH",PhotonEnergy1,SiliconAbsorptionLength,
+	SiliconMPT->AddProperty("ABSLENGTH", PhotonEnergy1, SiliconAbsorptionLength,
 						   2);
 
 	Silicon->SetMaterialPropertiesTable(SiliconMPT);
@@ -264,6 +262,8 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 	G4double StartPhi = 0.*deg;
 	G4double DeltaPhi = 360.*deg;
 
+	fOilLevel = 2*m;
+	fFoamLevel = 0.2*m;
 
 	// Camera
 
@@ -402,7 +402,7 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 
 	G4LogicalVolume* logicOil = new G4LogicalVolume(solidOil,Petroleum,"Oil");
 
-	G4ThreeVector positionOil = G4ThreeVector(0.*cm,0*cm,-1*(CameraHalfLength)+fOilLevel/2);
+	G4ThreeVector positionOil = G4ThreeVector(0.*cm, 0*cm, -1*(CameraHalfLength)+fOilLevel/2);
 
 	G4VPhysicalVolume* physiOil = new G4PVPlacement(0,positionOil,
 														  "Oil",logicOil,
@@ -413,7 +413,7 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 
 	G4LogicalVolume* logicFoam = new G4LogicalVolume(solidFoam,Foam,"Foam");
 
-	G4ThreeVector positionFoam = G4ThreeVector(0.*cm,0*cm,-1*(CameraHalfLength)+fOilLevel + fFoamLevel/2);
+	G4ThreeVector positionFoam = G4ThreeVector(0.*cm, 0*cm, -1*(CameraHalfLength)+ fOilLevel + fFoamLevel/2);
 
 	G4VPhysicalVolume* physiFoam = new G4PVPlacement(0,positionFoam,
 														  "Foam",logicFoam,
@@ -523,7 +523,7 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 	logicCrystal->SetVisAttributes(Att1);
 
 	//Yellow color for camera
-	G4VisAttributes* Att2= new G4VisAttributes(G4Colour(1.0,1.0,0.0));
+	G4VisAttributes* Att2= new G4VisAttributes(G4Colour(1.0,1.0,0.0,0.5));
 	Att2->SetForceSolid(true);
 	logicCamera->SetVisAttributes(Att2);
 

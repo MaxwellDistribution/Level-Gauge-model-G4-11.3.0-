@@ -70,6 +70,7 @@ int main(int argc, char** argv)
 
   // initialize G4 kernel
 //  runManager->Initialize();
+  runManager->Initialize();
   
   // set mandatory user action class
 
@@ -105,3 +106,12 @@ int main(int argc, char** argv)
 }
 
 //....oooOO0OOooo........oooOO0OOooo........oooOO0OOooo........oooOO0OOooo.....
+
+// /gps/particle gamma
+// /gps/position -5.0 0.0 5.0 m
+// /gps/direction 1.0 0.0 -0.5
+// /gps/energy 100 keV
+
+// Run action opens file, creates ntuples, closes file for each event
+// Event action initialises scint photons for events, takes energy for "gun" gammas and fills ntuples for photons and histos
+// Stepping action analyses events, fills the rest of ntuples and gives logic what to fill ntuples for scint photons and histos with
