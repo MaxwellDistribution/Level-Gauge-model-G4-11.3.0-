@@ -19,19 +19,71 @@
 
 #include "G4RunManager.hh"
 
+#include "globals.hh"
+
 #include "fstream"
 #include "iomanip"
 
 using namespace std;
 
-SteppingAction::SteppingAction(EventAction* EvAct)
-:eventAction(EvAct)
+SteppingAction::SteppingAction(EventAction* EvAct) : eventAction(EvAct)
 { }
 
 SteppingAction::~SteppingAction()
 { }
 
 void SteppingAction::UserSteppingAction(const G4Step* aStep)
+{
+
+	const G4String currentPhysicalName
+    = aStep->GetPreStepPoint()->GetPhysicalVolume()->GetName();
+    //cout << currentPhysicalName <<endl;
+	G4ThreeVector posPhoton = aStep->GetPreStepPoint()->GetPosition();
+
+	G4int evt = G4RunManager::GetRunManager()->GetCurrentEvent()->GetEventID();
+
+    const G4String particleName
+	= aStep->GetTrack()->GetDefinition()->GetParticleName();
+
+	 const G4int particlePDG
+	= aStep->GetTrack()->GetDefinition()->GetPDGEncoding();
+
+	G4double EdepStep = aStep->GetTotalEnergyDeposit();
+
+	if (eventAction->runAction->tree1 == nullptr) 
+	{
+		G4Exception("SteppingAction::UserSteppingAction", "IHBSAKJDNVKIJNSAJHDB", FatalException, "runAction is not initialized!"); 
+	}
+    
+	eventAction->runAction->event = evt;
+	eventAction->runAction->x = posPhoton[0];
+	eventAction->runAction->y = posPhoton[1];
+	eventAction->runAction->z = posPhoton[2];
+	//eventAction->runAction->particleName = particleName;
+	eventAction->runAction->particlePDG = particlePDG;
+	eventAction->runAction->energy = EdepStep;
+
+	eventAction->runAction->tree1->Fill();
+
+	if (currentPhysicalName == "Crystal")
+	{
+		if (EdepStep > 0.) eventAction->EdepInCrystal = eventAction->EdepInCrystal + EdepStep;
+	}
+
+	// check if the photon is absorbed in the sensitive volume
+	if (currentPhysicalName == "SiPM"/* || currentPhysicalName == "SiPM2"||currentPhysicalName == "SiPM3" || currentPhysicalName == "SiPM4"*/ /*|| currentPhysicalName == "SiPM5" || currentPhysicalName == "SiPM6"*/)
+	{
+		const G4String ProcessName = aStep -> GetPostStepPoint() -> GetProcessDefinedStep() -> GetProcessName();
+		//if (ProcessName == "OpAbsorption"){
+		if (particleName == "opticalphoton"){
+			eventAction->nAbsPhotons++;
+			}
+		//}
+	}
+}
+
+
+/*void SteppingAction::UserSteppingAction(const G4Step* aStep)
 {
 	const G4String currentPhysicalName
     = aStep->GetPreStepPoint()->GetPhysicalVolume()->GetName();
@@ -69,7 +121,7 @@ void SteppingAction::UserSteppingAction(const G4Step* aStep)
 	}
 
 	// check if the photon is absorbed in the sensitive volume
-	if (currentPhysicalName == "SiPM"/* || currentPhysicalName == "SiPM2"||currentPhysicalName == "SiPM3" || currentPhysicalName == "SiPM4"*/ /*|| currentPhysicalName == "SiPM5" || currentPhysicalName == "SiPM6"*/){
+	if (currentPhysicalName == "SiPM"/* || currentPhysicalName == "SiPM2"||currentPhysicalName == "SiPM3" || currentPhysicalName == "SiPM4"*/ /*|| currentPhysicalName == "SiPM5" || currentPhysicalName == "SiPM6"*//*){
 		const G4String ProcessName = aStep -> GetPostStepPoint() -> GetProcessDefinedStep() -> GetProcessName();
 		//if (ProcessName == "OpAbsorption"){
 		if (particleName == "opticalphoton"){
@@ -77,5 +129,4 @@ void SteppingAction::UserSteppingAction(const G4Step* aStep)
 			}
 		//}
 	}
-}
-
+}*/

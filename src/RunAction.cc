@@ -7,12 +7,18 @@
 #include "RunAction.hh"
 #include "Analysis.hh"
 
+#include "globals.hh"
+
 #include "G4RunManager.hh"
 #include "G4UnitsTable.hh"
 #include "G4SystemOfUnits.hh"
 
 #include "G4Run.hh"
 #include "G4ios.hh"
+
+#include "TFile.h"
+#include "TTree.h"
+#include "TH1D.h"
 
 #include <iomanip>
 #include <sstream>
@@ -22,6 +28,108 @@
 #include <string>
 #include <fstream>
 RunAction::RunAction() : G4UserRunAction()
+{
+	//Histogram 2: electric bogaloo
+
+	xmin = 0; // in keV
+	xmax = 2e3; // in keV
+	binsize = 1; // in keV
+	nbins= (int)((xmax-xmin)/binsize);
+	histo1 = new TH1D("histo1", "Edep in crystal", nbins, xmin, xmax);
+
+	xmin = 0; // in штук
+	xmax = 1e3; // in штук
+	binsize = 1; // in штук
+	nbins= (int)((xmax-xmin)/binsize);
+	histo2 = new TH1D("histo2", "Number of absorbed photons", nbins, xmin, xmax);
+
+	//Growing trees
+
+	TTree *tree1 = new TTree("tree1", "Event tree");
+
+	event = 0;
+	x = 0.0;
+	y = 0.0;
+	z = 0.0;
+	//particleName = "";
+	particlePDG = 0;
+	energy = 0.0;
+
+	tree1->Branch("event", &event);
+	tree1->Branch("x", &x);
+	tree1->Branch("y", &y);
+	tree1->Branch("z", &z);
+	//tree1->Branch("particleName", &particleName);
+	tree1->Branch("particlePDG", &particlePDG);
+	tree1->Branch("energy", &energy);
+
+	TTree *tree2 = new TTree("tree2", "Photon tree");
+
+	Edeposited = 0.0;
+	Nphotons = 0;
+
+	tree2->Branch("Edeposited", &Edeposited);
+	tree2->Branch("Nphotons", &Nphotons);
+}
+
+RunAction::~RunAction()
+{
+}
+
+void RunAction::BeginOfRunAction(const G4Run*)
+{
+	//inform the runManager to save random number seed
+	G4RunManager::GetRunManager()->SetRandomNumberStore(true);
+
+	
+
+	// Open an output file
+	//
+	ifstream myfile;
+	G4String a;
+    myfile.open("data/number.txt");
+    myfile >> a;
+    cout << a;
+    myfile.close();
+
+	G4String fileName = "data/Edep";
+	fileName+=a;
+	fileName+=".root";
+
+	TFile *file = new TFile(fileName, "RECREATE");
+	//analysisManager->OpenFile(fileName);
+}
+
+void RunAction::EndOfRunAction(const G4Run*)
+{
+	histo1->Write();
+	histo2->Write();
+
+	tree1->Write();
+	tree2->Write();
+
+	file->Write();
+	file->Close();
+}
+
+/*TTree* RunAction::GetTree1() const {
+    return tree1;
+}
+
+TTree* RunAction::GetTree2() const {
+    return tree2;
+}
+
+TH1D* RunAction::GetHisto1() const {
+    return histo1;
+}
+
+TH1D* RunAction::GetHisto2() const {
+    return histo2;
+}*/
+
+
+/*RunAction::RunAction() : G4UserRunAction()
 {
 	  // Create analysis manager
 	  // The choice of analysis technology is done via selecting of a namespace
@@ -60,7 +168,7 @@ RunAction::RunAction() : G4UserRunAction()
           analysisManager->CreateH1("Histo2","Absorbed Photons", nbins, xmin, xmax);
 
       // Here we need some units!
-     /* xmin = 0; // in ns
+      /*xmin = 0; // in ns
 	  xmax = 500; // in ns
 	  binsize = 2; // in ns
 	  nbins= (int)(xmax-xmin)/binsize;
@@ -74,7 +182,7 @@ RunAction::RunAction() : G4UserRunAction()
 
 	  // Creating ntuple
 	  //
-	  analysisManager->CreateNtuple("B4", "Edep and TrackL...");
+	  /*analysisManager->CreateNtuple("B4", "Edep and TrackL...");
 	  analysisManager->CreateNtupleDColumn("Edep");
 	  analysisManager->CreateNtupleDColumn("nAbsPhotons");
 
@@ -91,9 +199,9 @@ RunAction::RunAction() : G4UserRunAction()
 
 	  analysisManager->FinishNtuple(1);
 
-}
+}*/
 
-RunAction::~RunAction()
+/*RunAction::~RunAction()
 {
 	delete G4AnalysisManager::Instance();
 }
@@ -146,6 +254,6 @@ void RunAction::EndOfRunAction(const G4Run*)
 	  analysisManager->Write();
 	  analysisManager->CloseFile();
 
-}
+}*/
 
 

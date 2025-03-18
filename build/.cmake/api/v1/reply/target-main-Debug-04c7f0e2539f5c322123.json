@@ -12,6 +12,7 @@
 		[
 			"add_executable",
 			"install",
+			"link_directories",
 			"target_link_libraries",
 			"set_target_properties",
 			"include",
@@ -32,63 +33,75 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 36,
+				"line" : 47,
 				"parent" : 0
 			},
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 75,
+				"line" : 87,
 				"parent" : 0
 			},
 			{
 				"command" : 2,
 				"file" : 0,
-				"line" : 37,
+				"line" : 39,
 				"parent" : 0
 			},
 			{
-				"command" : 5,
+				"command" : 3,
+				"file" : 0,
+				"line" : 48,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
 				"file" : 0,
 				"line" : 13,
 				"parent" : 0
 			},
 			{
 				"file" : 2,
-				"parent" : 4
-			},
-			{
-				"command" : 4,
-				"file" : 2,
-				"line" : 495,
 				"parent" : 5
 			},
 			{
-				"file" : 1,
+				"command" : 5,
+				"file" : 2,
+				"line" : 495,
 				"parent" : 6
 			},
 			{
-				"command" : 3,
+				"file" : 1,
+				"parent" : 7
+			},
+			{
+				"command" : 4,
 				"file" : 1,
 				"line" : 175,
-				"parent" : 7
+				"parent" : 8
 			},
 			{
-				"command" : 3,
+				"command" : 4,
 				"file" : 1,
 				"line" : 95,
-				"parent" : 7
+				"parent" : 8
 			},
 			{
-				"command" : 3,
+				"command" : 4,
 				"file" : 1,
 				"line" : 87,
-				"parent" : 7
+				"parent" : 8
 			},
 			{
-				"command" : 6,
+				"command" : 7,
 				"file" : 0,
 				"line" : 23,
+				"parent" : 0
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 38,
 				"parent" : 0
 			}
 		]
@@ -102,94 +115,98 @@
 					"fragment" : "-g"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"fragment" : "-fPIC"
 				}
 			],
 			"defines" : 
 			[
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"define" : "G4LIB_BUILD_DLL"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"define" : "G4UI_USE_QT"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"define" : "G4VIS_USE_OPENGLQT"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"define" : "G4VIS_USE_OPENGLX"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"define" : "G4VIS_USE_TOOLSSG_QT_GLES"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"define" : "G4VIS_USE_TOOLSSG_QT_ZB"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"define" : "G4VIS_USE_TOOLSSG_X11_GLES"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"define" : "G4VIS_USE_TOOLSSG_X11_ZB"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"define" : "PTL_BUILD_DLL"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"define" : "QT_CORE_LIB"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"define" : "QT_GUI_LIB"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"define" : "QT_WIDGETS_LIB"
 				}
 			],
 			"includes" : 
 			[
 				{
-					"backtrace" : 11,
+					"backtrace" : 12,
 					"path" : "/home/maxwell/Geant4Projects/LevelGauge/include"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 13,
+					"path" : "/home/maxwell/CERN_Root/root/include"
+				},
+				{
+					"backtrace" : 4,
 					"isSystem" : true,
 					"path" : "/home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"isSystem" : true,
 					"path" : "/usr/include/x86_64-linux-gnu/qt5"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"isSystem" : true,
 					"path" : "/usr/include/x86_64-linux-gnu/qt5/QtCore"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"isSystem" : true,
 					"path" : "/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"isSystem" : true,
 					"path" : "/usr/include/x86_64-linux-gnu/qt5/QtGui"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"isSystem" : true,
 					"path" : "/usr/include/x86_64-linux-gnu/qt5/QtWidgets"
 				}
@@ -236,191 +253,296 @@
 				"role" : "flags"
 			},
 			{
-				"fragment" : "-Wl,-rpath,/home/maxwell/Geant4/geant4-v11.3.0-install/lib:",
+				"backtrace" : 3,
+				"fragment" : "-L/home/maxwell/CERN_Root/root/lib",
+				"role" : "libraryPath"
+			},
+			{
+				"fragment" : "-Wl,-rpath,/home/maxwell/CERN_Root/root/lib:/home/maxwell/Geant4/geant4-v11.3.0-install/lib:",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4Tree.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4FR.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4GMocren.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4visHepRep.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4RayTracer.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4VRML.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4ToolsSG.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4OpenGL.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4vis_management.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4modeling.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4interfaces.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4mctruth.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4geomtext.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4error_propagation.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4readout.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4physicslists.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4run.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4event.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4tracking.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4parmodels.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4processes.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4digits_hits.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4track.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4particles.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4geometry.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4materials.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
+				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4graphics_reps.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 8,
-				"fragment" : "/usr/lib/x86_64-linux-gnu/libQt5Widgets.so.5.15.8",
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libCore.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 8,
-				"fragment" : "/usr/lib/x86_64-linux-gnu/libQt5Gui.so.5.15.8",
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libImt.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 8,
-				"fragment" : "/usr/lib/x86_64-linux-gnu/libQt5Core.so.5.15.8",
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libRIO.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
-				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4analysis.so",
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libNet.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libHist.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libGraf.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libGraf3d.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libGpad.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libROOTDataFrame.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libTree.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libTreePlayer.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libRint.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libPostscript.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libMatrix.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libPhysics.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libMathCore.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libThread.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libMultiProc.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libROOTVecOps.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/CERN_Root/root/lib/libGui.so",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 9,
-				"fragment" : "/usr/lib/x86_64-linux-gnu/libexpat.so",
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libQt5Widgets.so.5.15.8",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
-				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4zlib.so",
+				"backtrace" : 9,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libQt5Gui.so.5.15.8",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
-				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4intercoms.so",
+				"backtrace" : 9,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libQt5Core.so.5.15.8",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
-				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4global.so",
-				"role" : "libraries"
-			},
-			{
-				"backtrace" : 3,
-				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4clhep.so",
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4analysis.so",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 10,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libexpat.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4zlib.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4intercoms.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4global.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4clhep.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 11,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4ptl.so.3.0.0",
 				"role" : "libraries"
 			}

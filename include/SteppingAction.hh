@@ -4,19 +4,23 @@
 
 #include "G4UserSteppingAction.hh"
 
+#include "RunAction.hh"
+#include "EventAction.hh"
+
 class EventAction;
-// class RunAction;
+class RunAction;
 
 class SteppingAction : public G4UserSteppingAction
 {
   public:
-    SteppingAction(EventAction*);
+    SteppingAction(EventAction* evAct);
     ~SteppingAction();
 
     void UserSteppingAction(const G4Step*);
 
-  private:
+  public:
     EventAction* eventAction;
+    RunAction* runAction;
 
 };
 

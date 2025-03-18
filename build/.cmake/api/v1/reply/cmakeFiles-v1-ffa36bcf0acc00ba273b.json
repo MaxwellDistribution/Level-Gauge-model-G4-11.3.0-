@@ -526,6 +526,50 @@
 			"path" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/cmake/Geant4/UseGeant4.cmake"
 		},
 		{
+			"isExternal" : true,
+			"path" : "/home/maxwell/CERN_Root/root/cmake/ROOTConfig-version.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/maxwell/CERN_Root/root/cmake/ROOTConfig.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/maxwell/CERN_Root/root/cmake/RootMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.25/Modules/CMakeParseArguments.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/maxwell/CERN_Root/root/cmake/ROOTConfig-targets.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/maxwell/CERN_Root/root/cmake/ROOTConfig-targets-release.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.25/Modules/CMakeFindDependencyMacro.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/maxwell/CERN_Root/root/cmake/modules/FindVdt.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.25/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.25/Modules/FindPackageMessage.cmake"
+		},
+		{
 			"path" : "vis.mac"
 		},
 		{
@@ -536,6 +580,9 @@
 		},
 		{
 			"path" : "run1.mac"
+		},
+		{
+			"path" : "run0.mac"
 		}
 	],
 	"kind" : "cmakeFiles",

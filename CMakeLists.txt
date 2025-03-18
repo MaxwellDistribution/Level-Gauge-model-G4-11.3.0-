@@ -31,10 +31,21 @@ file(GLOB sources ${PROJECT_SOURCE_DIR}/src/*.cc)
 file(GLOB headers ${PROJECT_SOURCE_DIR}/include/*.hh)
 
 #----------------------------------------------------------------------------
+# Find ROOT package and its components
+find_package(ROOT REQUIRED COMPONENTS Core RIO Hist Gui)
+if(ROOT_FOUND)
+  message(STATUS "ROOT found: ${ROOT_VERSION}")
+  include_directories(${ROOT_INCLUDE_DIRS})
+  link_directories(${ROOT_LIBRARY_DIR})
+else()
+  message(FATAL_ERROR "ROOT not found. Please install CERN ROOT and set up environment.")
+endif()
+
+#----------------------------------------------------------------------------
 # Add the executable, and link it to the Geant4 libraries
 #
 add_executable(main main.cc ${sources} ${headers})
-target_link_libraries(main ${Geant4_LIBRARIES})
+target_link_libraries(main ${Geant4_LIBRARIES} ${ROOT_LIBRARIES})
 
 #----------------------------------------------------------------------------
 #
@@ -59,6 +70,7 @@ set(SCRIPTS
   init.mac
   init_vis.mac
   run1.mac
+  run0.mac
   )
 
 foreach(_script ${SCRIPTS})

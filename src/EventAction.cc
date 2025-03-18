@@ -15,13 +15,16 @@
 
 #include "globals.hh"
 
+#include "TFile.h"
+#include "TTree.h"
+#include "TH1D.h"
+
 //#include "iomanip"
 
 using namespace std;
 using namespace CLHEP;
 
-EventAction::EventAction(RunAction*)
-:G4UserEventAction()//, EdepInCrystal(0.), nAbsPhotons(0.), absTime(0.)
+EventAction::EventAction(RunAction* runAct) : G4UserEventAction()
 {}
 
 EventAction::~EventAction()
@@ -46,6 +49,28 @@ void EventAction::BeginOfEventAction(const G4Event*)
 }
 
 void EventAction::EndOfEventAction(const G4Event* evt)
+{
+  //int i = 0;
+  // Accumulate statistics
+	//
+  runAction->histo1->Fill(EdepInCrystal);
+  runAction->histo2->Fill(nAbsPhotons);
+
+  runAction->tree2 = new TTree("tree2", "Photon tree");
+
+  runAction->Edeposited = EdepInCrystal;
+  runAction->Nphotons = nAbsPhotons;
+	
+  G4int eventID = 1 + evt->GetEventID();
+  //G4int printModulo = G4RunManager::GetRunManager()->GetPrintProgress();
+  G4int printModulo = 1000;
+  if ( ( printModulo > 0 ) && ( eventID % printModulo == 0 ) )
+  {
+    G4cout << "---> End of event: " << eventID << G4endl;
+  }
+}
+
+/*void EventAction::EndOfEventAction(const G4Event* evt)
 {
 
 	  // Accumulate statistics
@@ -74,4 +99,4 @@ void EventAction::EndOfEventAction(const G4Event* evt)
   {
     G4cout << "---> End of event: " << eventID << G4endl;
   }
-}
+}*/

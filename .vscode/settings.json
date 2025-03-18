@@ -1,6 +1,8 @@
 {
     "files.associations": {
         "rbuf": "cpp",
-        "buffer": "cpp"
+        "buffer": "cpp",
+        "iomanip": "cpp",
+        "*.icc": "cpp"
     }
 }

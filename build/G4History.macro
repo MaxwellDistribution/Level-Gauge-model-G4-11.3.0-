@@ -40,11 +40,5 @@
 /vis/viewer/set/autoRefresh true
 /vis/viewer/refresh
 /vis/verbose warnings
-/gps/position -5.0 0.0 5.0 m
-/gps/particle gamma
-/gps/energy 600 keV
-/gps/direction 1.0 0.0 -1.0
-/run/beamOn 1000
+/run/beamOn 1
 /vis/scene/notifyHandlers scene-0
-/analysis/h1/getVector
-/analysis/h2/getVector
