@@ -3,6 +3,14 @@
         "rbuf": "cpp",
         "buffer": "cpp",
         "iomanip": "cpp",
-        "*.icc": "cpp"
+        "*.icc": "cpp",
+        "_tess": "cpp",
+        "event": "cpp",
+        "group": "cpp",
+        "matrix": "cpp",
+        "node": "cpp",
+        "noderef": "cpp",
+        "separator": "cpp",
+        "fstream": "cpp"
     }
 }

@@ -17,6 +17,8 @@
 #include "Analysis.hh"
 #include "G4SteppingManager.hh"
 
+#include "EventContainer.hh"
+
 #include "G4RunManager.hh"
 
 #include "globals.hh"
@@ -34,6 +36,8 @@ SteppingAction::~SteppingAction()
 
 void SteppingAction::UserSteppingAction(const G4Step* aStep)
 {
+	RunAction* runAction = RunAction::getInstance();
+	EventContainer* eventContainer = runAction->GetEventContainer();
 
 	const G4String currentPhysicalName
     = aStep->GetPreStepPoint()->GetPhysicalVolume()->GetName();
@@ -50,20 +54,29 @@ void SteppingAction::UserSteppingAction(const G4Step* aStep)
 
 	G4double EdepStep = aStep->GetTotalEnergyDeposit();
 
-	if (eventAction->runAction->tree1 == nullptr) 
+	/*if (eventAction->runAction == nullptr) 
 	{
 		G4Exception("SteppingAction::UserSteppingAction", "IHBSAKJDNVKIJNSAJHDB", FatalException, "runAction is not initialized!"); 
-	}
+	}*/
     
-	eventAction->runAction->event = evt;
-	eventAction->runAction->x = posPhoton[0];
-	eventAction->runAction->y = posPhoton[1];
-	eventAction->runAction->z = posPhoton[2];
-	//eventAction->runAction->particleName = particleName;
-	eventAction->runAction->particlePDG = particlePDG;
-	eventAction->runAction->energy = EdepStep;
+	eventContainer->energy = EdepStep;
+	eventContainer->event = evt;
+	eventContainer->x = posPhoton[0];
+	eventContainer->y = posPhoton[1];
+	eventContainer->z = posPhoton[2];
+	eventContainer->particlePDG = particlePDG;
 
-	eventAction->runAction->tree1->Fill();
+	runAction->GetEventTree()->Fill();
+
+	//eventAction->runAction->event = evt;
+	//eventAction->runAction->x = posPhoton[0];
+	//eventAction->runAction->y = posPhoton[1];
+	//eventAction->runAction->z = posPhoton[2];
+	//eventAction->runAction->particleName = particleName;
+	//eventAction->runAction->particlePDG = particlePDG;
+	//eventAction->runAction->energy = EdepStep;
+
+	//eventAction->runAction->tree1->Fill();
 
 	if (currentPhysicalName == "Crystal")
 	{
@@ -75,9 +88,10 @@ void SteppingAction::UserSteppingAction(const G4Step* aStep)
 	{
 		const G4String ProcessName = aStep -> GetPostStepPoint() -> GetProcessDefinedStep() -> GetProcessName();
 		//if (ProcessName == "OpAbsorption"){
-		if (particleName == "opticalphoton"){
+		if (particleName == "opticalphoton")
+		{
 			eventAction->nAbsPhotons++;
-			}
+		}
 		//}
 	}
 }

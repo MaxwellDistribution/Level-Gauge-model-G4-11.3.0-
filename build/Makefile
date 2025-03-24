@@ -270,6 +270,30 @@ src/EventAction.cc.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/EventAction.cc.s
 .PHONY : src/EventAction.cc.s
 
+src/EventContainer.o: src/EventContainer.cc.o
+.PHONY : src/EventContainer.o
+
+# target to build an object file
+src/EventContainer.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/EventContainer.cc.o
+.PHONY : src/EventContainer.cc.o
+
+src/EventContainer.i: src/EventContainer.cc.i
+.PHONY : src/EventContainer.i
+
+# target to preprocess a source file
+src/EventContainer.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/EventContainer.cc.i
+.PHONY : src/EventContainer.cc.i
+
+src/EventContainer.s: src/EventContainer.cc.s
+.PHONY : src/EventContainer.s
+
+# target to generate assembly for a file
+src/EventContainer.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/EventContainer.cc.s
+.PHONY : src/EventContainer.cc.s
+
 src/PhysicsList.o: src/PhysicsList.cc.o
 .PHONY : src/PhysicsList.o
 
@@ -391,6 +415,9 @@ help:
 	@echo "... src/EventAction.o"
 	@echo "... src/EventAction.i"
 	@echo "... src/EventAction.s"
+	@echo "... src/EventContainer.o"
+	@echo "... src/EventContainer.i"
+	@echo "... src/EventContainer.s"
 	@echo "... src/PhysicsList.o"
 	@echo "... src/PhysicsList.i"
 	@echo "... src/PhysicsList.s"

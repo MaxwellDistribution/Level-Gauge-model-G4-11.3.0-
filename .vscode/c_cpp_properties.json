@@ -5,7 +5,8 @@
             "includePath": [
                 "${workspaceFolder}/**",
                 "/home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/",
-                "/home/maxwell/CERN_Root/root/include/"
+                "/home/maxwell/CERN_Root/root/include/",
+                "${workspaceFolder}/include"
             ],
             "defines": [],
             "compilerPath": "/usr/bin/clang",

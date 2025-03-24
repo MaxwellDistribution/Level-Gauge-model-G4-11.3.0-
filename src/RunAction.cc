@@ -5,13 +5,16 @@
 ///////////////////////////////////////////
 
 #include "RunAction.hh"
-#include "Analysis.hh"
+//#include "Analysis.hh"
 
 #include "globals.hh"
 
 #include "G4RunManager.hh"
 #include "G4UnitsTable.hh"
 #include "G4SystemOfUnits.hh"
+
+#include "PhotonContainer.hh"
+#include "EventContainer.hh"
 
 #include "G4Run.hh"
 #include "G4ios.hh"
@@ -27,49 +30,12 @@
 #include <cstring>
 #include <string>
 #include <fstream>
+
+RunAction* RunAction::runAction = nullptr;
+
 RunAction::RunAction() : G4UserRunAction()
 {
-	//Histogram 2: electric bogaloo
-
-	xmin = 0; // in keV
-	xmax = 2e3; // in keV
-	binsize = 1; // in keV
-	nbins= (int)((xmax-xmin)/binsize);
-	histo1 = new TH1D("histo1", "Edep in crystal", nbins, xmin, xmax);
-
-	xmin = 0; // in штук
-	xmax = 1e3; // in штук
-	binsize = 1; // in штук
-	nbins= (int)((xmax-xmin)/binsize);
-	histo2 = new TH1D("histo2", "Number of absorbed photons", nbins, xmin, xmax);
-
-	//Growing trees
-
-	TTree *tree1 = new TTree("tree1", "Event tree");
-
-	event = 0;
-	x = 0.0;
-	y = 0.0;
-	z = 0.0;
-	//particleName = "";
-	particlePDG = 0;
-	energy = 0.0;
-
-	tree1->Branch("event", &event);
-	tree1->Branch("x", &x);
-	tree1->Branch("y", &y);
-	tree1->Branch("z", &z);
-	//tree1->Branch("particleName", &particleName);
-	tree1->Branch("particlePDG", &particlePDG);
-	tree1->Branch("energy", &energy);
-
-	TTree *tree2 = new TTree("tree2", "Photon tree");
-
-	Edeposited = 0.0;
-	Nphotons = 0;
-
-	tree2->Branch("Edeposited", &Edeposited);
-	tree2->Branch("Nphotons", &Nphotons);
+	RunAction::runAction = this;
 }
 
 RunAction::~RunAction()
@@ -78,10 +44,62 @@ RunAction::~RunAction()
 
 void RunAction::BeginOfRunAction(const G4Run*)
 {
+	PhotonContainer* photonContainer = new PhotonContainer();
+	EventContainer* eventContainer = new EventContainer();
+
+	SetPhotonContainer(photonContainer);
+	SetEventContainer(eventContainer);
+	
 	//inform the runManager to save random number seed
 	G4RunManager::GetRunManager()->SetRandomNumberStore(true);
 
-	
+	//Histogram 2: electric bogaloo
+
+	xmin = 0; // in keV
+	xmax = 2e3; // in keV
+	binsize = 1; // in keV
+	nbins= (int)((xmax-xmin)/binsize);
+	TH1D* histo_1 = new TH1D("histo1", "Edep in crystal", nbins, xmin, xmax);
+
+	xmin = 0; // in штук
+	xmax = 1e3; // in штук
+	binsize = 1; // in штук
+	nbins= (int)((xmax-xmin)/binsize);
+	TH1D* histo_2 = new TH1D("histo2", "Number of absorbed photons", nbins, xmin, xmax);
+
+	SetHistoScint(histo_1);
+	SetHistoDet(histo_2);
+
+	//Growing trees
+
+	TTree *tree_1 = new TTree("tree1", "Event tree");
+
+	/*eventContainer->event = 0;
+	eventContainer->x = 0.0;
+	eventContainer->y = 0.0;
+	eventContainer->z = 0.0;
+	//eventContainer->particleName = "";
+	eventContainer->particlePDG = 0;
+	eventContainer->energy = 0.0;*/
+
+	tree_1->Branch("event", &(GetEventContainer()->event));
+	tree_1->Branch("x", &(GetEventContainer()->x));
+	tree_1->Branch("y", &(GetEventContainer()->y));
+	tree_1->Branch("z", &(GetEventContainer()->z));
+	//tree1->Branch("particleName", &particleName);
+	tree_1->Branch("particlePDG", &(GetEventContainer()->particlePDG));
+	tree_1->Branch("energy", &(GetEventContainer()->energy));
+
+	TTree *tree_2 = new TTree("tree2", "Photon tree");
+
+	//Edeposited = photonContainer->EnergyDeposited;
+	//Nphotons = photonContainer->NumberOfPhotons;
+
+	tree_2->Branch("Edeposited", &(GetPhotonContainer()->EnergyDeposited));
+	tree_2->Branch("Nphotons", &(GetPhotonContainer()->NumberOfPhotons));
+
+	SetEventTree(tree_1);
+	SetPhotonTree(tree_2);
 
 	// Open an output file
 	//
@@ -97,26 +115,27 @@ void RunAction::BeginOfRunAction(const G4Run*)
 	fileName+=".root";
 
 	TFile *file = new TFile(fileName, "RECREATE");
+	SetFile(file);
 	//analysisManager->OpenFile(fileName);
 }
 
 void RunAction::EndOfRunAction(const G4Run*)
 {
-	histo1->Write();
-	histo2->Write();
+	GetHistoScint()->Write();
+	GetHistoDet()->Write();
 
-	tree1->Write();
-	tree2->Write();
+	GetEventTree()->Write();
+	GetPhotonTree()->Write();
 
-	file->Write();
-	file->Close();
+	GetFile()->Write();
+	GetFile()->Close();
 }
 
 /*TTree* RunAction::GetTree1() const {
     return tree1;
 }
 
-TTree* RunAction::GetTree2() const {
+Tree* RunAction::GetTree2() const {
     return tree2;
 }
 

@@ -1,5 +1,5 @@
 #include "EventAction.hh"
-#include "Analysis.hh"
+//#include "Analysis.hh"
 #include "Randomize.hh" // do we really need this?
 #include <iomanip>
 
@@ -13,11 +13,9 @@
 #include "G4EventManager.hh"
 #include "G4UnitsTable.hh"
 
-#include "globals.hh"
+#include "PhotonContainer.hh"
 
-#include "TFile.h"
-#include "TTree.h"
-#include "TH1D.h"
+#include "globals.hh"
 
 //#include "iomanip"
 
@@ -50,16 +48,25 @@ void EventAction::BeginOfEventAction(const G4Event*)
 
 void EventAction::EndOfEventAction(const G4Event* evt)
 {
+  RunAction* runAction = RunAction::getInstance();
+
+  PhotonContainer* photonContainer = runAction->GetPhotonContainer();
+  //RunAction* runAction = new RunAction;
   //int i = 0;
   // Accumulate statistics
 	//
-  runAction->histo1->Fill(EdepInCrystal);
-  runAction->histo2->Fill(nAbsPhotons);
+  if (runAction->GetHistoScint() == nullptr)
+  {
+    G4Exception("EventAction::UserEventAction", "IHBSAKJDNVKIJNSAJHDB", FatalException, "Histo is not initialized!");
+  }
 
-  runAction->tree2 = new TTree("tree2", "Photon tree");
+  runAction->GetHistoScint()->Fill(EdepInCrystal);
+  runAction->GetHistoDet()->Fill(nAbsPhotons);
 
-  runAction->Edeposited = EdepInCrystal;
-  runAction->Nphotons = nAbsPhotons;
+  photonContainer->EnergyDeposited = EdepInCrystal;
+  photonContainer->NumberOfPhotons = nAbsPhotons;
+
+  runAction->GetPhotonTree()->Fill();
 	
   G4int eventID = 1 + evt->GetEventID();
   //G4int printModulo = G4RunManager::GetRunManager()->GetPrintProgress();

@@ -30,7 +30,7 @@ class EventAction : public G4UserEventAction
     void EndOfEventAction(const G4Event*);
 
   public:
-    RunAction* runAction;
+    //RunAction* runAction;
 
     void accumulateEnergy(G4double);
 

@@ -180,6 +180,57 @@ CMakeFiles/main.dir/src/SteppingAction.cc.o: \
  /usr/include/c++/12/bits/istream.tcc \
  /usr/include/c++/12/bits/sstream.tcc \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/tls.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/globals.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ios.hh \
+ /usr/include/c++/12/iostream /usr/include/c++/12/algorithm \
+ /usr/include/c++/12/bits/stl_algo.h \
+ /usr/include/c++/12/bits/algorithmfwd.h \
+ /usr/include/c++/12/bits/stl_heap.h \
+ /usr/include/c++/12/bits/stl_tempbuf.h \
+ /usr/include/c++/12/bits/uniform_int_dist.h \
+ /usr/include/c++/12/pstl/glue_algorithm_defs.h \
+ /usr/include/c++/12/pstl/execution_defs.h \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4String.hh \
+ /usr/include/c++/12/cstring /usr/include/string.h /usr/include/strings.h \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4String.icc \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/templates.hh \
+ /usr/include/c++/12/climits \
+ /usr/lib/gcc/x86_64-linux-gnu/12/include/limits.h \
+ /usr/lib/gcc/x86_64-linux-gnu/12/include/syslimits.h \
+ /usr/include/limits.h /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+ /usr/include/linux/limits.h \
+ /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Exception.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ExceptionSeverity.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4EnvironmentUtils.hh \
+ /usr/include/c++/12/iomanip /usr/include/c++/12/locale \
+ /usr/include/c++/12/bits/locale_facets_nonio.h /usr/include/c++/12/ctime \
+ /usr/include/x86_64-linux-gnu/c++/12/bits/time_members.h \
+ /usr/include/x86_64-linux-gnu/c++/12/bits/messages_members.h \
+ /usr/include/libintl.h /usr/include/c++/12/bits/codecvt.h \
+ /usr/include/c++/12/bits/locale_facets_nonio.tcc \
+ /usr/include/c++/12/bits/locale_conv.h \
+ /usr/include/c++/12/bits/quoted_string.h /usr/include/c++/12/map \
+ /usr/include/c++/12/bits/stl_tree.h \
+ /usr/include/c++/12/ext/aligned_buffer.h \
+ /usr/include/c++/12/bits/node_handle.h \
+ /usr/include/c++/12/bits/stl_map.h /usr/include/c++/12/tuple \
+ /usr/include/c++/12/bits/uses_allocator.h \
+ /usr/include/c++/12/bits/stl_multimap.h \
+ /usr/include/c++/12/bits/erase_if.h /usr/include/c++/12/mutex \
+ /usr/include/c++/12/bits/chrono.h /usr/include/c++/12/ratio \
+ /usr/include/c++/12/bits/parse_numbers.h \
+ /usr/include/c++/12/bits/std_mutex.h \
+ /usr/include/c++/12/bits/unique_lock.h \
+ /home/maxwell/Geant4Projects/LevelGauge/include/EventContainer.hh \
+ /usr/include/c++/12/fstream \
+ /usr/include/x86_64-linux-gnu/c++/12/bits/basic_file.h \
+ /usr/include/x86_64-linux-gnu/c++/12/bits/c++io.h \
+ /usr/include/c++/12/bits/fstream.tcc \
+ /home/maxwell/Geant4Projects/LevelGauge/include/PhotonContainer.hh \
  /home/maxwell/CERN_Root/root/include/TFile.h /usr/include/c++/12/atomic \
  /usr/include/c++/12/bits/atomic_base.h \
  /usr/include/c++/12/bits/atomic_lockfree_defines.h \
@@ -198,7 +249,6 @@ CMakeFiles/main.dir/src/SteppingAction.cc.o: \
  /home/maxwell/CERN_Root/root/include/TObject.h \
  /home/maxwell/CERN_Root/root/include/Rtypes.h \
  /home/maxwell/CERN_Root/root/include/strtok.h \
- /usr/include/c++/12/cstring /usr/include/string.h /usr/include/strings.h \
  /home/maxwell/CERN_Root/root/include/strlcpy.h /usr/include/unistd.h \
  /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
  /usr/include/x86_64-linux-gnu/bits/environments.h \
@@ -221,23 +271,14 @@ CMakeFiles/main.dir/src/SteppingAction.cc.o: \
  /home/maxwell/CERN_Root/root/include/RVersion.h \
  /home/maxwell/CERN_Root/root/include/TString.h \
  /home/maxwell/CERN_Root/root/include/TMathBase.h \
- /usr/include/c++/12/algorithm /usr/include/c++/12/bits/stl_algo.h \
- /usr/include/c++/12/bits/algorithmfwd.h \
- /usr/include/c++/12/bits/stl_heap.h \
- /usr/include/c++/12/bits/stl_tempbuf.h \
- /usr/include/c++/12/bits/uniform_int_dist.h \
- /usr/include/c++/12/pstl/glue_algorithm_defs.h \
- /usr/include/c++/12/pstl/execution_defs.h \
  /home/maxwell/CERN_Root/root/include/ROOT/TypeTraits.hxx \
  /usr/include/c++/12/memory \
  /usr/include/c++/12/bits/stl_raw_storage_iter.h \
  /usr/include/c++/12/bits/align.h /usr/include/c++/12/bit \
- /usr/include/c++/12/bits/uses_allocator.h \
- /usr/include/c++/12/bits/unique_ptr.h /usr/include/c++/12/tuple \
+ /usr/include/c++/12/bits/unique_ptr.h \
  /usr/include/c++/12/bits/shared_ptr.h \
  /usr/include/c++/12/bits/shared_ptr_base.h \
  /usr/include/c++/12/bits/allocated_ptr.h \
- /usr/include/c++/12/ext/aligned_buffer.h \
  /usr/include/c++/12/ext/concurrence.h \
  /usr/include/c++/12/bits/shared_ptr_atomic.h \
  /usr/include/c++/12/backward/auto_ptr.h \
@@ -258,12 +299,7 @@ CMakeFiles/main.dir/src/SteppingAction.cc.o: \
  /usr/include/c++/12/array /usr/include/c++/12/compare \
  /usr/include/c++/12/cassert /usr/include/assert.h \
  /usr/include/c++/12/utility /usr/include/c++/12/bits/stl_relops.h \
- /usr/include/c++/12/map /usr/include/c++/12/bits/stl_tree.h \
- /usr/include/c++/12/bits/node_handle.h \
- /usr/include/c++/12/bits/stl_map.h \
- /usr/include/c++/12/bits/stl_multimap.h \
- /usr/include/c++/12/bits/erase_if.h /usr/include/c++/12/unordered_set \
- /usr/include/c++/12/bits/hashtable.h \
+ /usr/include/c++/12/unordered_set /usr/include/c++/12/bits/hashtable.h \
  /usr/include/c++/12/bits/hashtable_policy.h \
  /usr/include/c++/12/bits/enable_special_members.h \
  /usr/include/c++/12/bits/unordered_set.h \
@@ -279,11 +315,7 @@ CMakeFiles/main.dir/src/SteppingAction.cc.o: \
  /home/maxwell/CERN_Root/root/include/Rtypes.h \
  /home/maxwell/CERN_Root/root/include/ROOT/TRWSpinLock.hxx \
  /home/maxwell/CERN_Root/root/include/ROOT/TSpinMutex.hxx \
- /usr/include/c++/12/condition_variable /usr/include/c++/12/bits/chrono.h \
- /usr/include/c++/12/ratio /usr/include/c++/12/ctime \
- /usr/include/c++/12/bits/parse_numbers.h \
- /usr/include/c++/12/bits/std_mutex.h \
- /usr/include/c++/12/bits/unique_lock.h /usr/include/c++/12/mutex \
+ /usr/include/c++/12/condition_variable \
  /home/maxwell/CERN_Root/root/include/TTree.h \
  /home/maxwell/CERN_Root/root/include/ROOT/TIOFeatures.hxx \
  /home/maxwell/CERN_Root/root/include/TArrayD.h \
@@ -311,37 +343,8 @@ CMakeFiles/main.dir/src/SteppingAction.cc.o: \
  /home/maxwell/CERN_Root/root/include/TFitResultPtr.h \
  /usr/include/c++/12/cfloat \
  /usr/lib/gcc/x86_64-linux-gnu/12/include/float.h \
- /usr/include/c++/12/fstream /usr/include/c++/12/bits/codecvt.h \
- /usr/include/x86_64-linux-gnu/c++/12/bits/basic_file.h \
- /usr/include/x86_64-linux-gnu/c++/12/bits/c++io.h \
- /usr/include/c++/12/bits/fstream.tcc \
  /home/maxwell/Geant4Projects/LevelGauge/include/EventAction.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UserEventAction.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/globals.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ios.hh \
- /usr/include/c++/12/iostream \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4String.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4String.icc \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/templates.hh \
- /usr/include/c++/12/climits \
- /usr/lib/gcc/x86_64-linux-gnu/12/include/limits.h \
- /usr/lib/gcc/x86_64-linux-gnu/12/include/syslimits.h \
- /usr/include/limits.h /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
- /usr/include/x86_64-linux-gnu/bits/local_lim.h \
- /usr/include/linux/limits.h \
- /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
- /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
- /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Exception.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ExceptionSeverity.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4EnvironmentUtils.hh \
- /usr/include/c++/12/iomanip /usr/include/c++/12/locale \
- /usr/include/c++/12/bits/locale_facets_nonio.h \
- /usr/include/x86_64-linux-gnu/c++/12/bits/time_members.h \
- /usr/include/x86_64-linux-gnu/c++/12/bits/messages_members.h \
- /usr/include/libintl.h /usr/include/c++/12/bits/locale_facets_nonio.tcc \
- /usr/include/c++/12/bits/locale_conv.h \
- /usr/include/c++/12/bits/quoted_string.h \
  /home/maxwell/Geant4Projects/LevelGauge/include/EventAction.hh \
  /home/maxwell/Geant4Projects/LevelGauge/include/Analysis.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4AnalysisManager.hh \
@@ -611,6 +614,7 @@ CMakeFiles/main.dir/src/SteppingAction.cc.o: \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UserSteppingAction.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VSteppingVerbose.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/trkgdefs.hh \
+ /home/maxwell/Geant4Projects/LevelGauge/include/EventContainer.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4RunManager.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Event.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/evtdefs.hh \

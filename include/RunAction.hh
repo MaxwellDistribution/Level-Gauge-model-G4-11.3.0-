@@ -3,7 +3,10 @@
 #define RunAction_h 1
 
 #include "G4UserRunAction.hh"
-//#include "globals.hh"
+#include "globals.hh"
+
+#include "EventContainer.hh"
+#include "PhotonContainer.hh"
 
 #include "TFile.h"
 #include "TTree.h"
@@ -22,39 +25,59 @@ class RunAction : public G4UserRunAction
     ~RunAction();
 
   public:
+
+    static RunAction* runAction;
+
+    static RunAction* getInstance()
+    {
+      if(runAction == nullptr) 
+      {
+        runAction = new RunAction;
+      } 
+      return runAction;
+    }
+
     void BeginOfRunAction(const G4Run*);
     void EndOfRunAction(const G4Run*);
 
-  TTree *GetTree1() const;
-  TTree *GetTree2() const;
-  TH1D *GetHisto1() const;
-  TH1D *GetHisto2() const;
-  
-	G4double xmin;
-	G4double xmax;
-	G4int binsize;
-	G4int nbins;
+  public:
+    void SetEventTree(TTree* tree1) {eventTree = tree1;}
+    TTree *GetEventTree() const {return eventTree;}
 
-  G4int event;
-	G4double x;
-	G4double y;
-	G4double z;
-	//G4String particleName;
-	G4double particlePDG;
-	G4double energy;
+    void SetPhotonTree(TTree* tree2) {photonTree = tree2;}
+    TTree *GetPhotonTree() const {return photonTree;}
 
-  G4double Edeposited;
-	G4int Nphotons;
+    void SetHistoScint(TH1D* histo1) {histoScint = histo1;}
+    TH1D* GetHistoScint() const {return histoScint;}
 
-  TH1D *histo1;
-	TH1D *histo2;
+    void SetHistoDet(TH1D* histo2) {histoDet = histo2;}
+    TH1D* GetHistoDet() const {return histoDet;}
 
-  TTree *tree1;
-  TTree *tree2;
+    void SetFile(TFile* File) {file = File;}
+    TFile* GetFile() const {return file;}
 
-  TFile *file;
+    void SetEventContainer(EventContainer* EC) {eventContainer = EC;}
+    EventContainer* GetEventContainer() const {return eventContainer;}
 
+    void SetPhotonContainer(PhotonContainer* PC) {photonContainer = PC;}
+    PhotonContainer* GetPhotonContainer() const {return photonContainer;}
+
+  private:
+    TTree* eventTree;
+    TTree* photonTree;
+
+    TH1D* histoScint;
+    TH1D* histoDet;
+
+    G4double xmin;
+	  G4double xmax;
+    G4int binsize;
+    G4int nbins;
+
+    TFile* file;
+
+    EventContainer* eventContainer;
+    PhotonContainer* photonContainer;
 };
 
 #endif
-
