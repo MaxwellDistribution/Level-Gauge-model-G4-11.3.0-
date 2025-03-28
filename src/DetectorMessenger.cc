@@ -29,16 +29,18 @@ DetectorMessenger::~DetectorMessenger()
   delete fDirectory;
 
   delete fFoamLevelCmd;
- delete fDirectory_Foam;
+  delete fDirectory_Foam;
 }
 
 void DetectorMessenger::SetNewValue(G4UIcommand* cmd, G4String val)
 {
-  if (cmd == fOilLevelCmd) {
+  if (cmd == fOilLevelCmd) 
+  {
     fDetectorConstruction->SetOilLevel(fOilLevelCmd->GetNewDoubleValue(val));
   }
 
- if (cmd == fFoamLevelCmd) {
+  if (cmd == fFoamLevelCmd) 
+  {
     fDetectorConstruction->SetFoamLevel(fFoamLevelCmd->GetNewDoubleValue(val));
   }
 }

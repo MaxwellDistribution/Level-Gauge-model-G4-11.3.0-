@@ -15,6 +15,7 @@
 
 #include "PhotonContainer.hh"
 #include "EventContainer.hh"
+#include "RunMessenger.hh"
 
 #include "G4Run.hh"
 #include "G4ios.hh"
@@ -36,17 +37,23 @@ RunAction* RunAction::runAction = nullptr;
 RunAction::RunAction() : G4UserRunAction()
 {
 	RunAction::runAction = this;
+
+	RunMessenger* runMessenger = new RunMessenger(runAction);
 }
 
 RunAction::~RunAction()
 {
+	if(runMessenger)
+	{
+		delete runMessenger;
+	}
 }
 
 void RunAction::BeginOfRunAction(const G4Run*)
 {
 	PhotonContainer* photonContainer = new PhotonContainer();
 	EventContainer* eventContainer = new EventContainer();
-
+	
 	SetPhotonContainer(photonContainer);
 	SetEventContainer(eventContainer);
 	
@@ -86,7 +93,7 @@ void RunAction::BeginOfRunAction(const G4Run*)
 	tree_1->Branch("x", &(GetEventContainer()->x));
 	tree_1->Branch("y", &(GetEventContainer()->y));
 	tree_1->Branch("z", &(GetEventContainer()->z));
-	//tree1->Branch("particleName", &particleName);
+	tree_1->Branch("particleName", &(GetEventContainer()->particleName));
 	tree_1->Branch("particlePDG", &(GetEventContainer()->particlePDG));
 	tree_1->Branch("energy", &(GetEventContainer()->energy));
 
@@ -110,11 +117,12 @@ void RunAction::BeginOfRunAction(const G4Run*)
     cout << a;
     myfile.close();
 
-	G4String fileName = "data/Edep";
-	fileName+=a;
-	fileName+=".root";
+	//fileName = "data/Edep";
+	//fileName+=a;
+	//fileName+=".root";
+	G4cout << GetFileName() << " ------ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" <<G4endl;
 
-	TFile *file = new TFile(fileName, "RECREATE");
+	TFile *file = new TFile(GetFileName(), "RECREATE");
 	SetFile(file);
 	//analysisManager->OpenFile(fileName);
 }

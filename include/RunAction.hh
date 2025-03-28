@@ -7,6 +7,8 @@
 
 #include "EventContainer.hh"
 #include "PhotonContainer.hh"
+#include "ValueContainer.hh"
+#include "RunMessenger.hh"
 
 #include "TFile.h"
 #include "TTree.h"
@@ -17,6 +19,7 @@
 using namespace std;
 
 class G4Run;
+class RunMessenger;
 
 class RunAction : public G4UserRunAction
 {
@@ -62,6 +65,15 @@ class RunAction : public G4UserRunAction
     void SetPhotonContainer(PhotonContainer* PC) {photonContainer = PC;}
     PhotonContainer* GetPhotonContainer() const {return photonContainer;}
 
+    //void SetValueContainer(ValueContainer* VC) {valueContainer = VC;}
+    //ValueContainer* GetValueContainer() const {return valueContainer;}
+
+    void SetRunMessenger(RunMessenger* run1) {runMessenger = run1;}
+    virtual RunMessenger* GetRunMessenger() {return runMessenger;}
+
+    void SetFileName(G4String name) {fileName = name;}
+    G4String GetFileName() {return fileName;}
+
   private:
     TTree* eventTree;
     TTree* photonTree;
@@ -75,6 +87,9 @@ class RunAction : public G4UserRunAction
     G4int nbins;
 
     TFile* file;
+
+    RunMessenger* runMessenger;
+    G4String fileName;
 
     EventContainer* eventContainer;
     PhotonContainer* photonContainer;

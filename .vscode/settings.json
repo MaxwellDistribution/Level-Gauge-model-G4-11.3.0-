@@ -11,6 +11,8 @@
         "node": "cpp",
         "noderef": "cpp",
         "separator": "cpp",
-        "fstream": "cpp"
+        "fstream": "cpp",
+        "new": "cpp",
+        "iostream": "cpp"
     }
 }

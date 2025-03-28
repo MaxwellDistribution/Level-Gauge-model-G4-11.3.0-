@@ -125,24 +125,10 @@ CMakeFiles/main.dir/src/EventAction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/EventAction.cc.s"
 	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/maxwell/Geant4Projects/LevelGauge/src/EventAction.cc -o CMakeFiles/main.dir/src/EventAction.cc.s
 
-CMakeFiles/main.dir/src/EventContainer.cc.o: CMakeFiles/main.dir/flags.make
-CMakeFiles/main.dir/src/EventContainer.cc.o: /home/maxwell/Geant4Projects/LevelGauge/src/EventContainer.cc
-CMakeFiles/main.dir/src/EventContainer.cc.o: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/maxwell/Geant4Projects/LevelGauge/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/main.dir/src/EventContainer.cc.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/EventContainer.cc.o -MF CMakeFiles/main.dir/src/EventContainer.cc.o.d -o CMakeFiles/main.dir/src/EventContainer.cc.o -c /home/maxwell/Geant4Projects/LevelGauge/src/EventContainer.cc
-
-CMakeFiles/main.dir/src/EventContainer.cc.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/main.dir/src/EventContainer.cc.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/maxwell/Geant4Projects/LevelGauge/src/EventContainer.cc > CMakeFiles/main.dir/src/EventContainer.cc.i
-
-CMakeFiles/main.dir/src/EventContainer.cc.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/EventContainer.cc.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/maxwell/Geant4Projects/LevelGauge/src/EventContainer.cc -o CMakeFiles/main.dir/src/EventContainer.cc.s
-
 CMakeFiles/main.dir/src/PhysicsList.cc.o: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/PhysicsList.cc.o: /home/maxwell/Geant4Projects/LevelGauge/src/PhysicsList.cc
 CMakeFiles/main.dir/src/PhysicsList.cc.o: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/maxwell/Geant4Projects/LevelGauge/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/main.dir/src/PhysicsList.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/maxwell/Geant4Projects/LevelGauge/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/main.dir/src/PhysicsList.cc.o"
 	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/PhysicsList.cc.o -MF CMakeFiles/main.dir/src/PhysicsList.cc.o.d -o CMakeFiles/main.dir/src/PhysicsList.cc.o -c /home/maxwell/Geant4Projects/LevelGauge/src/PhysicsList.cc
 
 CMakeFiles/main.dir/src/PhysicsList.cc.i: cmake_force
@@ -156,7 +142,7 @@ CMakeFiles/main.dir/src/PhysicsList.cc.s: cmake_force
 CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o: /home/maxwell/Geant4Projects/LevelGauge/src/PrimaryGeneratorAction.cc
 CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/maxwell/Geant4Projects/LevelGauge/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/maxwell/Geant4Projects/LevelGauge/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o"
 	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o -MF CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o.d -o CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o -c /home/maxwell/Geant4Projects/LevelGauge/src/PrimaryGeneratorAction.cc
 
 CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.i: cmake_force
@@ -170,7 +156,7 @@ CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.s: cmake_force
 CMakeFiles/main.dir/src/RunAction.cc.o: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/RunAction.cc.o: /home/maxwell/Geant4Projects/LevelGauge/src/RunAction.cc
 CMakeFiles/main.dir/src/RunAction.cc.o: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/maxwell/Geant4Projects/LevelGauge/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/main.dir/src/RunAction.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/maxwell/Geant4Projects/LevelGauge/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/main.dir/src/RunAction.cc.o"
 	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/RunAction.cc.o -MF CMakeFiles/main.dir/src/RunAction.cc.o.d -o CMakeFiles/main.dir/src/RunAction.cc.o -c /home/maxwell/Geant4Projects/LevelGauge/src/RunAction.cc
 
 CMakeFiles/main.dir/src/RunAction.cc.i: cmake_force
@@ -180,6 +166,20 @@ CMakeFiles/main.dir/src/RunAction.cc.i: cmake_force
 CMakeFiles/main.dir/src/RunAction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/RunAction.cc.s"
 	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/maxwell/Geant4Projects/LevelGauge/src/RunAction.cc -o CMakeFiles/main.dir/src/RunAction.cc.s
+
+CMakeFiles/main.dir/src/RunMessenger.cc.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/src/RunMessenger.cc.o: /home/maxwell/Geant4Projects/LevelGauge/src/RunMessenger.cc
+CMakeFiles/main.dir/src/RunMessenger.cc.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/maxwell/Geant4Projects/LevelGauge/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/main.dir/src/RunMessenger.cc.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/RunMessenger.cc.o -MF CMakeFiles/main.dir/src/RunMessenger.cc.o.d -o CMakeFiles/main.dir/src/RunMessenger.cc.o -c /home/maxwell/Geant4Projects/LevelGauge/src/RunMessenger.cc
+
+CMakeFiles/main.dir/src/RunMessenger.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/main.dir/src/RunMessenger.cc.i"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/maxwell/Geant4Projects/LevelGauge/src/RunMessenger.cc > CMakeFiles/main.dir/src/RunMessenger.cc.i
+
+CMakeFiles/main.dir/src/RunMessenger.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/RunMessenger.cc.s"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/maxwell/Geant4Projects/LevelGauge/src/RunMessenger.cc -o CMakeFiles/main.dir/src/RunMessenger.cc.s
 
 CMakeFiles/main.dir/src/SteppingAction.cc.o: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/SteppingAction.cc.o: /home/maxwell/Geant4Projects/LevelGauge/src/SteppingAction.cc
@@ -201,10 +201,10 @@ main_OBJECTS = \
 "CMakeFiles/main.dir/src/DetectorConstruction.cc.o" \
 "CMakeFiles/main.dir/src/DetectorMessenger.cc.o" \
 "CMakeFiles/main.dir/src/EventAction.cc.o" \
-"CMakeFiles/main.dir/src/EventContainer.cc.o" \
 "CMakeFiles/main.dir/src/PhysicsList.cc.o" \
 "CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o" \
 "CMakeFiles/main.dir/src/RunAction.cc.o" \
+"CMakeFiles/main.dir/src/RunMessenger.cc.o" \
 "CMakeFiles/main.dir/src/SteppingAction.cc.o"
 
 # External object files for target main
@@ -214,10 +214,10 @@ main: CMakeFiles/main.dir/main.cc.o
 main: CMakeFiles/main.dir/src/DetectorConstruction.cc.o
 main: CMakeFiles/main.dir/src/DetectorMessenger.cc.o
 main: CMakeFiles/main.dir/src/EventAction.cc.o
-main: CMakeFiles/main.dir/src/EventContainer.cc.o
 main: CMakeFiles/main.dir/src/PhysicsList.cc.o
 main: CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o
 main: CMakeFiles/main.dir/src/RunAction.cc.o
+main: CMakeFiles/main.dir/src/RunMessenger.cc.o
 main: CMakeFiles/main.dir/src/SteppingAction.cc.o
 main: CMakeFiles/main.dir/build.make
 main: /home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4Tree.so

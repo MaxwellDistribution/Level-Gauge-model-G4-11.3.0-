@@ -10,7 +10,7 @@ struct EventContainer
     G4double x;
     G4double y;
     G4double z;
-    //G4String particleName;
+    std::string particleName;
     G4double particlePDG;
     G4double energy;
 };

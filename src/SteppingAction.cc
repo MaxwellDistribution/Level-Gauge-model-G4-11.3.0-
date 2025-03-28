@@ -59,24 +59,15 @@ void SteppingAction::UserSteppingAction(const G4Step* aStep)
 		G4Exception("SteppingAction::UserSteppingAction", "IHBSAKJDNVKIJNSAJHDB", FatalException, "runAction is not initialized!"); 
 	}*/
     
-	eventContainer->energy = EdepStep;
 	eventContainer->event = evt;
 	eventContainer->x = posPhoton[0];
 	eventContainer->y = posPhoton[1];
 	eventContainer->z = posPhoton[2];
+	eventContainer->particleName = particleName;
 	eventContainer->particlePDG = particlePDG;
+	eventContainer->energy = EdepStep;
 
 	runAction->GetEventTree()->Fill();
-
-	//eventAction->runAction->event = evt;
-	//eventAction->runAction->x = posPhoton[0];
-	//eventAction->runAction->y = posPhoton[1];
-	//eventAction->runAction->z = posPhoton[2];
-	//eventAction->runAction->particleName = particleName;
-	//eventAction->runAction->particlePDG = particlePDG;
-	//eventAction->runAction->energy = EdepStep;
-
-	//eventAction->runAction->tree1->Fill();
 
 	if (currentPhysicalName == "Crystal")
 	{
