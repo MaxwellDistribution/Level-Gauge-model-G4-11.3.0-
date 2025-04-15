@@ -10,7 +10,8 @@
 /gps/position -5.0 0.0 5.0 m
 /gps/energy 662 keV
 /gps/ang/type iso
-/random/setSeeds 5 5
+/random/setSeeds 52 52
+/file/name data/large_sample_data.root
 #/random/setSavingFlag 1 
 #/random/setSeeds 1309865605 1309865605
 /gps/ang/minphi 177. degree
@@ -20,7 +21,7 @@
 #/process/inactivate Cerenkov
 ## Number of events to run
 /run/initialize
-/run/beamOn 50000000
+/run/beamOn 20000000
 
 #scintillator test:
 #/gps/particle gamma

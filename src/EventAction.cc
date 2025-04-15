@@ -31,9 +31,10 @@ EventAction::~EventAction()
 void EventAction::BeginOfEventAction(const G4Event*)
 {
 	// initialisation per event
-	EdepInCrystal = 0.;
-	nAbsPhotons = 0.;
-	absTime = 0.;
+	EdepInCrystal = 0.0;
+	nAbsPhotonsGen = 0.0;
+  nAbsPhotonsReg = 0.0;
+	absTime = 0.0;
 
     // Get energy of the primary particles (created with GPS)
    const PrimaryGeneratorAction* generatorAction
@@ -61,10 +62,12 @@ void EventAction::EndOfEventAction(const G4Event* evt)
   }
 
   runAction->GetHistoScint()->Fill(EdepInCrystal);
-  runAction->GetHistoDet()->Fill(nAbsPhotons);
+  runAction->GetHistoDet()->Fill(nAbsPhotonsReg);
+  runAction->GetHistoGen()->Fill(nAbsPhotonsGen);
 
   photonContainer->EnergyDeposited = EdepInCrystal;
-  photonContainer->NumberOfPhotons = nAbsPhotons;
+  photonContainer->NumberOfGeneratedPhotons = nAbsPhotonsGen;
+  photonContainer->NumberOfRegisteredPhotons = nAbsPhotonsReg;
 
   runAction->GetPhotonTree()->Fill();
 	

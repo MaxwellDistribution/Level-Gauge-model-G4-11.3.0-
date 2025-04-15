@@ -583,6 +583,9 @@
 		},
 		{
 			"path" : "run0.mac"
+		},
+		{
+			"path" : "runtest.mac"
 		}
 	],
 	"kind" : "cmakeFiles",

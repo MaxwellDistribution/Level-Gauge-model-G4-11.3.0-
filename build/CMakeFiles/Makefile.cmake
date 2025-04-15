@@ -34,6 +34,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/home/maxwell/Geant4Projects/LevelGauge/init_vis.mac"
   "/home/maxwell/Geant4Projects/LevelGauge/run0.mac"
   "/home/maxwell/Geant4Projects/LevelGauge/run1.mac"
+  "/home/maxwell/Geant4Projects/LevelGauge/runtest.mac"
   "/home/maxwell/Geant4Projects/LevelGauge/vis.mac"
   "/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfig.cmake"
   "/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigExtras.cmake"
@@ -122,6 +123,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "init_vis.mac"
   "run1.mac"
   "run0.mac"
+  "runtest.mac"
   "CMakeFiles/CMakeDirectoryInformation.cmake"
   )
 

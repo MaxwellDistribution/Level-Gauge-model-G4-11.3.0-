@@ -7,7 +7,6 @@
 
 #include "EventContainer.hh"
 #include "PhotonContainer.hh"
-#include "ValueContainer.hh"
 #include "RunMessenger.hh"
 
 #include "TFile.h"
@@ -56,6 +55,9 @@ class RunAction : public G4UserRunAction
     void SetHistoDet(TH1D* histo2) {histoDet = histo2;}
     TH1D* GetHistoDet() const {return histoDet;}
 
+    void SetHistoGen(TH1D* histo3) {histoGen = histo3;}
+    TH1D* GetHistoGen() const {return histoGen;}
+
     void SetFile(TFile* File) {file = File;}
     TFile* GetFile() const {return file;}
 
@@ -64,9 +66,6 @@ class RunAction : public G4UserRunAction
 
     void SetPhotonContainer(PhotonContainer* PC) {photonContainer = PC;}
     PhotonContainer* GetPhotonContainer() const {return photonContainer;}
-
-    //void SetValueContainer(ValueContainer* VC) {valueContainer = VC;}
-    //ValueContainer* GetValueContainer() const {return valueContainer;}
 
     void SetRunMessenger(RunMessenger* run1) {runMessenger = run1;}
     virtual RunMessenger* GetRunMessenger() {return runMessenger;}
@@ -80,10 +79,11 @@ class RunAction : public G4UserRunAction
 
     TH1D* histoScint;
     TH1D* histoDet;
+    TH1D* histoGen;
 
     G4double xmin;
 	  G4double xmax;
-    G4int binsize;
+    G4double binsize;
     G4int nbins;
 
     TFile* file;

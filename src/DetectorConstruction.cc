@@ -381,9 +381,9 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 
 	G4VPhysicalVolume* physiSiPM5 = new G4PVPlacement(0,positionSiPM5,
 														  "SiPM5",logicSiPM5,
-														  physiWorld,false,0);
+														  physiWorld,false,0);*/
 
-	G4Box* solidSiPM6 = new G4Box("SiPM5",add_SiPMSize/2,add_SiPMSize/2,
+	/*G4Box* solidSiPM6 = new G4Box("SiPM5",add_SiPMSize/2,add_SiPMSize/2,
 										SiPMHalfLength);
 
 	G4LogicalVolume* logicSiPM6 = new G4LogicalVolume(solidSiPM6,
@@ -394,7 +394,7 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 
 	G4VPhysicalVolume* physiSiPM6 = new G4PVPlacement(0,positionSiPM6,
 														  "SiPM6",logicSiPM6,
-														  physiWorld,false,0);	*/
+														  physiWorld,false,0);*/
 
 	//Petroleum
  // G4Tubs* solidOil = new G4Tubs("Oil",0,CameraInnerRadius, 2.9389*m,StartPhi,DeltaPhi);
@@ -466,6 +466,7 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 	G4LogicalBorderSurface* CryPMTWinSurface4 =
     new G4LogicalBorderSurface("CryPMTWinSurface4",physiCrystal,physiSiPM4,
 							   OpCryPMTWinSurface4);*/
+
 	/*G4OpticalSurface* OpCryPMTWinSurface5 =
 	new G4OpticalSurface("CryPMTWinSurface5");
 
@@ -475,9 +476,9 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 
 	G4LogicalBorderSurface* CryPMTWinSurface5 =
     new G4LogicalBorderSurface("CryPMTWinSurface5",physiCrystal,physiSiPM5,
-							   OpCryPMTWinSurface5);
+							   OpCryPMTWinSurface5);*/
 
-	G4OpticalSurface* OpCryPMTWinSurface6 =
+	/*G4OpticalSurface* OpCryPMTWinSurface6 =
 	new G4OpticalSurface("CryPMTWinSurface6");
 
 	OpCryPMTWinSurface6->SetType(dielectric_dielectric);
@@ -486,7 +487,7 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 
 	G4LogicalBorderSurface* CryPMTWinSurface6 =
     new G4LogicalBorderSurface("CryPMTWinSurface6",physiCrystal,physiSiPM6,
-							   OpCryPMTWinSurface6);	*/
+							   OpCryPMTWinSurface6);*/
 
 
 	//Scintillator - Tyvek
@@ -531,6 +532,8 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 	G4VisAttributes* Att3= new G4VisAttributes(G4Colour(0.0,0.0,1.0));
 	Att3->SetForceSolid(true);
 	logicSiPM->SetVisAttributes(Att3);
+	//logicSiPM3->SetVisAttributes(Att3);
+	//logicSiPM5->SetVisAttributes(Att3);
 	//logicSiPM2->SetVisAttributes(Att3);
 
 	//White color for the isolation

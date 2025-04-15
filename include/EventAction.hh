@@ -34,7 +34,8 @@ class EventAction : public G4UserEventAction
 
     void accumulateEnergy(G4double);
 
-    G4int nAbsPhotons;
+    G4int nAbsPhotonsGen;
+    G4int nAbsPhotonsReg;
     //G4double     totEnergyDep;
     G4double absTime;
     //G4double     totEnergyDepCathod;

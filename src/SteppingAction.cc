@@ -69,19 +69,43 @@ void SteppingAction::UserSteppingAction(const G4Step* aStep)
 
 	runAction->GetEventTree()->Fill();
 
+	const G4ProcessType ProcessType = aStep->GetPostStepPoint()->GetProcessDefinedStep()->GetProcessType();
+
 	if (currentPhysicalName == "Crystal")
 	{
-		if (EdepStep > 0.) eventAction->EdepInCrystal = eventAction->EdepInCrystal + EdepStep;
+		if (EdepStep > 0.)
+		{
+			eventAction->EdepInCrystal = eventAction->EdepInCrystal + EdepStep;
+		}
+
+		if (particleName == "opticalphoton" && ProcessType == 3)
+		{
+			eventAction->nAbsPhotonsGen++;
+		}
 	}
 
-	// check if the photon is absorbed in the sensitive volume
-	if (currentPhysicalName == "SiPM"/* || currentPhysicalName == "SiPM2"||currentPhysicalName == "SiPM3" || currentPhysicalName == "SiPM4"*/ /*|| currentPhysicalName == "SiPM5" || currentPhysicalName == "SiPM6"*/)
+	/*const G4ProcessType ProcessType = aStep->GetPostStepPoint()->GetProcessDefinedStep()->GetProcessType();
+	const G4String volumeName = aStep->GetPreStepPoint()->GetPhysicalVolume()->GetName();
+
+	if (volumeName == "Crystal")
 	{
-		const G4String ProcessName = aStep -> GetPostStepPoint() -> GetProcessDefinedStep() -> GetProcessName();
+		if (particleName == "opticalphoton" && ProcessType == 3)
+		{
+			eventAction->nAbsPhotonsGen++;
+		}
+	}*/
+
+
+	// check if the photon is absorbed in the sensitive volume
+	if (currentPhysicalName == "SiPM" /*|| currentPhysicalName == "SiPM2"*/ 
+		|| currentPhysicalName == "SiPM3" /*|| currentPhysicalName == "SiPM4"*/ 
+		|| currentPhysicalName == "SiPM5" /*|| currentPhysicalName == "SiPM6"*/)
+	{
+		const G4String ProcessName = aStep->GetPostStepPoint()->GetProcessDefinedStep()->GetProcessName();
 		//if (ProcessName == "OpAbsorption"){
 		if (particleName == "opticalphoton")
 		{
-			eventAction->nAbsPhotons++;
+			eventAction->nAbsPhotonsReg++;
 		}
 		//}
 	}

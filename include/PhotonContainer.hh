@@ -7,7 +7,8 @@
 struct PhotonContainer
 {
     double EnergyDeposited;
-    int NumberOfPhotons;
+    int NumberOfGeneratedPhotons;
+    int NumberOfRegisteredPhotons;
 };
 
 

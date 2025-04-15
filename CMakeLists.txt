@@ -71,6 +71,7 @@ set(SCRIPTS
   init_vis.mac
   run1.mac
   run0.mac
+  runtest.mac
   )
 
 foreach(_script ${SCRIPTS})

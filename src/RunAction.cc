@@ -63,19 +63,32 @@ void RunAction::BeginOfRunAction(const G4Run*)
 	//Histogram 2: electric bogaloo
 
 	xmin = 0; // in keV
-	xmax = 2e3; // in keV
-	binsize = 1; // in keV
+	xmax = 5e-2; // in keV
+	binsize = 5e-4; // in keV
+
+	//G4cout << GetFileName() << "FIRST HISTO" <<G4endl;
 	nbins= (int)((xmax-xmin)/binsize);
 	TH1D* histo_1 = new TH1D("histo1", "Edep in crystal", nbins, xmin, xmax);
 
 	xmin = 0; // in штук
-	xmax = 1e3; // in штук
+	xmax = 100; // in штук
 	binsize = 1; // in штук
+
+	//G4cout << GetFileName() << "SECOND HISTO" <<G4endl;
 	nbins= (int)((xmax-xmin)/binsize);
 	TH1D* histo_2 = new TH1D("histo2", "Number of absorbed photons", nbins, xmin, xmax);
 
+	xmin = 0; // in штук
+	xmax = 400; // in штук
+	binsize = 1; // in штук
+
+	//G4cout << GetFileName() << "SECOND HISTO" <<G4endl;
+	nbins= (int)((xmax-xmin)/binsize);
+	TH1D* histo_3 = new TH1D("histo3", "Number of generated photons", nbins, xmin, xmax);
+
 	SetHistoScint(histo_1);
 	SetHistoDet(histo_2);
+	SetHistoGen(histo_3);
 
 	//Growing trees
 
@@ -103,7 +116,9 @@ void RunAction::BeginOfRunAction(const G4Run*)
 	//Nphotons = photonContainer->NumberOfPhotons;
 
 	tree_2->Branch("Edeposited", &(GetPhotonContainer()->EnergyDeposited));
-	tree_2->Branch("Nphotons", &(GetPhotonContainer()->NumberOfPhotons));
+	tree_2->Branch("NphotonsGen", &(GetPhotonContainer()->NumberOfGeneratedPhotons));
+	tree_2->Branch("NphotonsReg", &(GetPhotonContainer()->NumberOfRegisteredPhotons));
+
 
 	SetEventTree(tree_1);
 	SetPhotonTree(tree_2);
@@ -120,7 +135,7 @@ void RunAction::BeginOfRunAction(const G4Run*)
 	//fileName = "data/Edep";
 	//fileName+=a;
 	//fileName+=".root";
-	G4cout << GetFileName() << " ------ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" <<G4endl;
+	//G4cout << GetFileName() << " ------ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" <<G4endl;
 
 	TFile *file = new TFile(GetFileName(), "RECREATE");
 	SetFile(file);
@@ -131,6 +146,7 @@ void RunAction::EndOfRunAction(const G4Run*)
 {
 	GetHistoScint()->Write();
 	GetHistoDet()->Write();
+	GetHistoGen()->Write();
 
 	GetEventTree()->Write();
 	GetPhotonTree()->Write();
