@@ -61,6 +61,9 @@ class RunAction : public G4UserRunAction
     void SetFile(TFile* File) {file = File;}
     TFile* GetFile() const {return file;}
 
+    //void SetNGamma(G4int* NGamma) {nGamma = NGamma;}
+    //G4int* GetNGamma() {return nGamma;}
+
     void SetEventContainer(EventContainer* EC) {eventContainer = EC;}
     EventContainer* GetEventContainer() const {return eventContainer;}
 
@@ -80,6 +83,8 @@ class RunAction : public G4UserRunAction
     TH1D* histoScint;
     TH1D* histoDet;
     TH1D* histoGen;
+
+    //G4int* nGamma;
 
     G4double xmin;
 	  G4double xmax;

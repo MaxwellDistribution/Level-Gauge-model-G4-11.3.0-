@@ -1,0 +1,254 @@
+#1
+/gps/source/intensity 1.0
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 123.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#2
+/gps/source/add 0.9522
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 116.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#3
+/gps/source/add 0.9075
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 109.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#4
+/gps/source/add 0.8469
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 102.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#5
+/gps/source/add 0.6198
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 95.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#6
+/gps/source/add 0.7728
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 88.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#7
+/gps/source/add 0.7542
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 81.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#8
+/gps/source/add 0.6706
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 74.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#9
+/gps/source/add 0.5205
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 67.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#10
+/gps/source/add 0.6173
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 60.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#11
+/gps/source/add 0.6393
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 53.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#12
+/gps/source/add 0.6165
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 46.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#13
+/gps/source/add 0.5942
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 39.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#14
+/gps/source/add 0.5736
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 32.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#15
+/gps/source/add 0.5546
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 25.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#16
+/gps/source/add 0.537
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 18.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#17
+/gps/source/add 0.5208
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 11.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#18
+/gps/source/add 0.5059
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position 4.65 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#19
+/gps/source/add 0.4923
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -2.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#20
+/gps/source/add 0.4799
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -9.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#21
+/gps/source/add 0.4687
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -16.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#22
+/gps/source/add 0.4586
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -23.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#23
+/gps/source/add 0.4496
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -30.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#24
+/gps/source/add 0.4416
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -37.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#25
+/gps/source/add 0.4346
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -44.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#26
+/gps/source/add 0.0069
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -51.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#27
+/gps/source/add 0.4235
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -58.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#28
+/gps/source/add 0.4193
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -65.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#29
+/gps/source/add 0.4161
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -72.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#30
+/gps/source/add 0.4137
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -79.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#31
+/gps/source/add 0.4122
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -86.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#32
+/gps/source/add 0.4117
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -93.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#33
+/gps/source/add 0.4118
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -100.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#34
+/gps/source/add 0.413
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -107.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+#35
+/gps/source/add 0.415
+/gps/particle ion
+/gps/ion 27 60 0 0
+/gps/position -114.35 299.47 -203.5 mm
+/gps/energy 0 eV
+
+/process/inactivate Cerenkov
+/random/setSeeds {seed} {seed}
+/file/name {output_name}_{n}_{l}.root
+/run/initialize
+/process/had/rdm/thresholdForVeryLongDecayTime 1.0e+60 year
+/melt/level {l} mm
+/run/reinitializeGeometry
+/run/beamOn {n}
+

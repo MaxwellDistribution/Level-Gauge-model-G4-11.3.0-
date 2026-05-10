@@ -3,8 +3,12 @@ CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o: \
  /usr/include/stdc-predef.h \
  /home/maxwell/Geant4Projects/LevelGauge/include/PrimaryGeneratorAction.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VUserPrimaryGeneratorAction.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/globals.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ios.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4IonTable.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Ions.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ParticleDefinition.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4PDefManager.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4AutoLock.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Threading.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Types.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4GlobalConfig.hh \
  /usr/include/c++/12/complex \
@@ -180,6 +184,8 @@ CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o: \
  /usr/include/c++/12/bits/istream.tcc \
  /usr/include/c++/12/bits/sstream.tcc \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/tls.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/globals.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ios.hh \
  /usr/include/c++/12/iostream /usr/include/c++/12/algorithm \
  /usr/include/c++/12/bits/stl_algo.h \
  /usr/include/c++/12/bits/algorithmfwd.h \
@@ -222,40 +228,8 @@ CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o: \
  /usr/include/c++/12/bits/chrono.h /usr/include/c++/12/ratio \
  /usr/include/c++/12/bits/parse_numbers.h \
  /usr/include/c++/12/bits/std_mutex.h \
- /usr/include/c++/12/bits/unique_lock.h \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Event.hh \
- /usr/include/c++/12/set /usr/include/c++/12/bits/stl_set.h \
- /usr/include/c++/12/bits/stl_multiset.h \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/globals.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/evtdefs.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Allocator.hh \
- /usr/include/c++/12/cstddef \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4AllocatorPool.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4PrimaryVertex.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4PrimaryParticle.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ThreeVector.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/CLHEP/Vector/ThreeVector.h \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/CLHEP/Utility/defs.h \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/CLHEP/Vector/ThreeVector.icc \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/pwdefs.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4HCofThisEvent.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VHitsCollection.hh \
- /usr/include/c++/12/vector /usr/include/c++/12/bits/stl_uninitialized.h \
- /usr/include/c++/12/bits/stl_vector.h \
- /usr/include/c++/12/bits/stl_bvector.h \
- /usr/include/c++/12/bits/vector.tcc \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4DCofThisEvent.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VDigiCollection.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4TrajectoryContainer.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VTrajectory.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VUserEventInformation.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ParticleGun.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VPrimaryGenerator.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ParticleDefinition.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4PDefManager.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4AutoLock.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Threading.hh \
- /usr/include/c++/12/chrono /usr/include/c++/12/condition_variable \
+ /usr/include/c++/12/bits/unique_lock.h /usr/include/c++/12/chrono \
+ /usr/include/c++/12/condition_variable \
  /usr/include/c++/12/bits/shared_ptr.h \
  /usr/include/c++/12/bits/shared_ptr_base.h \
  /usr/include/c++/12/bits/allocated_ptr.h \
@@ -266,15 +240,44 @@ CMakeFiles/main.dir/src/PrimaryGeneratorAction.cc.o: \
  /usr/include/c++/12/bits/atomic_futex.h /usr/include/c++/12/atomic \
  /usr/include/c++/12/bits/std_function.h \
  /usr/include/c++/12/bits/std_thread.h /usr/include/c++/12/thread \
- /usr/include/c++/12/bits/this_thread_sleep.h \
+ /usr/include/c++/12/bits/this_thread_sleep.h /usr/include/c++/12/vector \
+ /usr/include/c++/12/bits/stl_uninitialized.h \
+ /usr/include/c++/12/bits/stl_vector.h \
+ /usr/include/c++/12/bits/stl_bvector.h \
+ /usr/include/c++/12/bits/vector.tcc \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/pwdefs.hh \
  /usr/include/c++/12/stdlib.h \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/CLHEP/Units/PhysicalConstants.h \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/CLHEP/Units/SystemOfUnits.h \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ParticleDefinition.icc \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ParticleMomentum.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ParticleTable.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ParticleTableIterator.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ParticleTable.icc \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/globals.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Event.hh \
+ /usr/include/c++/12/set /usr/include/c++/12/bits/stl_set.h \
+ /usr/include/c++/12/bits/stl_multiset.h \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/evtdefs.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Allocator.hh \
+ /usr/include/c++/12/cstddef \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4AllocatorPool.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4PrimaryVertex.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4PrimaryParticle.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ThreeVector.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/CLHEP/Vector/ThreeVector.h \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/CLHEP/Utility/defs.h \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/CLHEP/Vector/ThreeVector.icc \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4HCofThisEvent.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VHitsCollection.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4DCofThisEvent.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VDigiCollection.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4TrajectoryContainer.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VTrajectory.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VUserEventInformation.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ParticleGun.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VPrimaryGenerator.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ParticleMomentum.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ParticleTable.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ParticleDefinition.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ThreeVector.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ios.hh \

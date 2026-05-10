@@ -1,46 +1,84 @@
 #include "DetectorMessenger.hh"
 #include "DetectorConstruction.hh"
+#include "G4UIcmdWithADoubleAndUnit.hh"
 
 DetectorMessenger::DetectorMessenger(DetectorConstruction* detector): G4UImessenger(), fDetectorConstruction(detector)
 {
-  fDirectory = new G4UIdirectory("/oil/");
-  fDirectory->SetGuidance("Oil level control");
+  fDirectory_water = new G4UIdirectory("/water/");
+  fDirectory_water->SetGuidance("Water level and density control");
 
-  fOilLevelCmd = new G4UIcmdWithADoubleAndUnit("/oil/level", this);
-  fOilLevelCmd->SetGuidance("Set oil level, cm");
-  fOilLevelCmd->SetDefaultValue(1.0);
-  fOilLevelCmd->SetDefaultUnit("cm");
-  fOilLevelCmd->AvailableForStates(G4State_PreInit,G4State_Idle);
+  fWaterLevelCmd = new G4UIcmdWithADoubleAndUnit("/water/level", this);
+  fWaterLevelCmd->SetGuidance("Set water level, mm (max = 0.0, min = 150.1)");
+  fWaterLevelCmd->SetParameterName("Water level", true, true);
+  fWaterLevelCmd->SetDefaultValue(75.0);
+  fWaterLevelCmd->SetDefaultUnit("mm");
+  fWaterLevelCmd->AvailableForStates(G4State_PreInit,G4State_Idle);
 
- fDirectory_Foam = new G4UIdirectory("/foam/");
-  fDirectory_Foam->SetGuidance("Foam level control");
+  //fDirectory_density = new G4UIdirectory("//");
+  //fDirectory_density->SetGuidance("Foam level control");
 
-  fFoamLevelCmd = new G4UIcmdWithADoubleAndUnit("/foam/level", this);
-  fFoamLevelCmd->SetGuidance("Set foam level, cm");
-  fFoamLevelCmd->SetDefaultValue(1.0);
-  fFoamLevelCmd->SetDefaultUnit("cm");
-  fFoamLevelCmd->AvailableForStates(G4State_PreInit,G4State_Idle);
+  fWaterDensityCmd = new G4UIcmdWithADoubleAndUnit("/water/density", this);
+  fWaterDensityCmd->SetGuidance("Set water density, g/cm3");
+  fWaterDensityCmd->SetParameterName("Water density", true, true);
+  fWaterDensityCmd->SetDefaultValue(1.0);
+  fWaterDensityCmd->SetDefaultUnit("g/cm3");
+  fWaterDensityCmd->AvailableForStates(G4State_PreInit,G4State_Idle);
+  
 
+  fDirectory_melt = new G4UIdirectory("/melt/");
+  fDirectory_melt->SetGuidance("Melt introduction control");
+
+  fMeltLevelCmd = new G4UIcmdWithADoubleAndUnit("/melt/level", this);
+  fMeltLevelCmd->SetGuidance("Set melt level, mm (max = 0.0, min = 600)");
+  fMeltLevelCmd->SetParameterName("Melt level", true, true);
+  fMeltLevelCmd->SetDefaultValue(300.0);
+  fMeltLevelCmd->SetDefaultUnit("mm");
+  fMeltLevelCmd->AvailableForStates(G4State_PreInit,G4State_Idle);
 }
 
 DetectorMessenger::~DetectorMessenger()
 {
-  delete fOilLevelCmd;
-  delete fDirectory;
+  delete fWaterLevelCmd;
+  delete fWaterDensityCmd;
+  delete fDirectory_water;
 
-  delete fFoamLevelCmd;
-  delete fDirectory_Foam;
+  delete fMeltLevelCmd;
+  delete fDirectory_melt;
+
+  //delete fDirectory_density;
 }
 
 void DetectorMessenger::SetNewValue(G4UIcommand* cmd, G4String val)
 {
-  if (cmd == fOilLevelCmd) 
+  if (cmd == fWaterLevelCmd)
   {
-    fDetectorConstruction->SetOilLevel(fOilLevelCmd->GetNewDoubleValue(val));
+    fDetectorConstruction->SetWaterLevel(fWaterLevelCmd->GetNewDoubleValue(val)); 
   }
 
-  if (cmd == fFoamLevelCmd) 
+  if (cmd == fWaterDensityCmd)
   {
-    fDetectorConstruction->SetFoamLevel(fFoamLevelCmd->GetNewDoubleValue(val));
+    fDetectorConstruction->SetWaterDensity(fWaterDensityCmd->GetNewDoubleValue(val));
+  }
+
+  if (cmd == fMeltLevelCmd)
+  {
+    fDetectorConstruction->SetMeltLevel(fMeltLevelCmd->GetNewDoubleValue(val));
   }
 }
+
+/*G4String DetectorMessenger::GetCurrentValue(G4UIcommand* cmd)
+{
+  G4String value;
+
+  if (cmd == fWaterLevelCmd) 
+  {
+    value = fWaterLevelCmd->ConvertToString(fDetectorConstruction->GetWaterLevel(), "mm");
+  }
+
+  if (cmd == fWaterDensityCmd) 
+  {
+    value = fWaterDensityCmd->ConvertToString(fDetectorConstruction->GetWaterDensity(), "g/cm3");
+  }
+
+  return value;
+}*/

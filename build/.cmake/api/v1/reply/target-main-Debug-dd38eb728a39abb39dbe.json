@@ -33,25 +33,25 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 47,
+				"line" : 52,
 				"parent" : 0
 			},
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 88,
+				"line" : 109,
 				"parent" : 0
 			},
 			{
 				"command" : 2,
 				"file" : 0,
-				"line" : 39,
+				"line" : 44,
 				"parent" : 0
 			},
 			{
 				"command" : 3,
 				"file" : 0,
-				"line" : 48,
+				"line" : 53,
 				"parent" : 0
 			},
 			{
@@ -83,6 +83,12 @@
 			{
 				"command" : 4,
 				"file" : 1,
+				"line" : 235,
+				"parent" : 8
+			},
+			{
+				"command" : 4,
+				"file" : 1,
 				"line" : 95,
 				"parent" : 8
 			},
@@ -101,7 +107,7 @@
 			{
 				"command" : 7,
 				"file" : 0,
-				"line" : 38,
+				"line" : 43,
 				"parent" : 0
 			}
 		]
@@ -173,11 +179,11 @@
 			"includes" : 
 			[
 				{
-					"backtrace" : 12,
+					"backtrace" : 13,
 					"path" : "/home/maxwell/Geant4Projects/LevelGauge/include"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 14,
 					"path" : "/home/maxwell/CERN_Root/root/include"
 				},
 				{
@@ -325,6 +331,11 @@
 			{
 				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4geomtext.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4gdml.so",
 				"role" : "libraries"
 			},
 			{
@@ -513,12 +524,17 @@
 				"role" : "libraries"
 			},
 			{
+				"backtrace" : 10,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libxerces-c.so",
+				"role" : "libraries"
+			},
+			{
 				"backtrace" : 4,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4analysis.so",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 10,
+				"backtrace" : 11,
 				"fragment" : "/usr/lib/x86_64-linux-gnu/libexpat.so",
 				"role" : "libraries"
 			},
@@ -543,7 +559,7 @@
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 11,
+				"backtrace" : 12,
 				"fragment" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4ptl.so.3.0.0",
 				"role" : "libraries"
 			}
@@ -588,7 +604,8 @@
 				16,
 				17,
 				18,
-				19
+				19,
+				20
 			]
 		}
 	],
@@ -651,6 +668,11 @@
 		{
 			"backtrace" : 1,
 			"path" : "include/Analysis.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "include/CADMesh.hh",
 			"sourceGroupIndex" : 1
 		},
 		{

@@ -6,6 +6,7 @@
 
 struct PhotonContainer
 {
+    G4int NumberOfCapturedGamma;
     double EnergyDeposited;
     int NumberOfGeneratedPhotons;
     int NumberOfRegisteredPhotons;

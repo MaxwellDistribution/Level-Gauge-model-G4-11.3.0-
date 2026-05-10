@@ -890,18 +890,6 @@
 			"value" : "1"
 		},
 		{
-			"name" : "CMAKE_PREFIX_PATH",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "No help, variable specified on the command line."
-				}
-			],
-			"type" : "UNINITIALIZED",
-			"value" : "/home/maxwell/CERN_Root/root"
-		},
-		{
 			"name" : "CMAKE_PROJECT_DESCRIPTION",
 			"properties" : 
 			[
@@ -1320,6 +1308,18 @@
 			],
 			"type" : "INTERNAL",
 			"value" : "[/usr/include][/usr/lib/x86_64-linux-gnu/libX11.so][c ][v()]"
+		},
+		{
+			"name" : "FIND_PACKAGE_MESSAGE_DETAILS_XercesC",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Details about finding XercesC"
+				}
+			],
+			"type" : "INTERNAL",
+			"value" : "[/usr/lib/x86_64-linux-gnu/libxerces-c.so][/usr/include][3.2.4][v3.2.4(3.2.4)]"
 		},
 		{
 			"name" : "FREETYPE_INCLUDE_DIR_freetype2",
@@ -3203,7 +3203,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "X11_X11_xcb_INCLUDE_PATH-NOTFOUND"
+			"value" : "/usr/include"
 		},
 		{
 			"name" : "X11_X11_xcb_LIB",
@@ -3219,7 +3219,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "X11_X11_xcb_LIB-NOTFOUND"
+			"value" : "/usr/lib/x86_64-linux-gnu/libX11-xcb.so"
 		},
 		{
 			"name" : "X11_XRes_INCLUDE_PATH",
@@ -3555,7 +3555,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "X11_Xfixes_INCLUDE_PATH-NOTFOUND"
+			"value" : "/usr/include"
 		},
 		{
 			"name" : "X11_Xfixes_LIB",
@@ -3571,7 +3571,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "X11_Xfixes_LIB-NOTFOUND"
+			"value" : "/usr/lib/x86_64-linux-gnu/libXfixes.so"
 		},
 		{
 			"name" : "X11_Xft_INCLUDE_PATH",
@@ -3619,7 +3619,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "X11_Xi_INCLUDE_PATH-NOTFOUND"
+			"value" : "/usr/include"
 		},
 		{
 			"name" : "X11_Xi_LIB",
@@ -3635,7 +3635,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "X11_Xi_LIB-NOTFOUND"
+			"value" : "/usr/lib/x86_64-linux-gnu/libXi.so"
 		},
 		{
 			"name" : "X11_Xinerama_INCLUDE_PATH",
@@ -4131,7 +4131,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "X11_xcb_icccm_INCLUDE_PATH-NOTFOUND"
+			"value" : "/usr/include"
 		},
 		{
 			"name" : "X11_xcb_icccm_LIB",
@@ -4147,7 +4147,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "X11_xcb_icccm_LIB-NOTFOUND"
+			"value" : "/usr/lib/x86_64-linux-gnu/libxcb-icccm.so"
 		},
 		{
 			"name" : "X11_xcb_keysyms_INCLUDE_PATH",
@@ -4163,7 +4163,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "X11_xcb_keysyms_INCLUDE_PATH-NOTFOUND"
+			"value" : "/usr/include"
 		},
 		{
 			"name" : "X11_xcb_keysyms_LIB",
@@ -4179,7 +4179,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "X11_xcb_keysyms_LIB-NOTFOUND"
+			"value" : "/usr/lib/x86_64-linux-gnu/libxcb-keysyms.so"
 		},
 		{
 			"name" : "X11_xcb_randr_INCLUDE_PATH",
@@ -4195,7 +4195,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "X11_xcb_randr_INCLUDE_PATH-NOTFOUND"
+			"value" : "/usr/include"
 		},
 		{
 			"name" : "X11_xcb_randr_LIB",
@@ -4211,7 +4211,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "X11_xcb_randr_LIB-NOTFOUND"
+			"value" : "/usr/lib/x86_64-linux-gnu/libxcb-randr.so"
 		},
 		{
 			"name" : "X11_xcb_util_INCLUDE_PATH",
@@ -4227,7 +4227,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "X11_xcb_util_INCLUDE_PATH-NOTFOUND"
+			"value" : "/usr/include"
 		},
 		{
 			"name" : "X11_xcb_util_LIB",
@@ -4243,7 +4243,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "X11_xcb_util_LIB-NOTFOUND"
+			"value" : "/usr/lib/x86_64-linux-gnu/libxcb-util.so"
 		},
 		{
 			"name" : "X11_xcb_xfixes_INCLUDE_PATH",
@@ -4259,7 +4259,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "X11_xcb_xfixes_INCLUDE_PATH-NOTFOUND"
+			"value" : "/usr/include"
 		},
 		{
 			"name" : "X11_xcb_xfixes_LIB",
@@ -4275,7 +4275,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "X11_xcb_xfixes_LIB-NOTFOUND"
+			"value" : "/usr/lib/x86_64-linux-gnu/libxcb-xfixes.so"
 		},
 		{
 			"name" : "X11_xcb_xkb_LIB",
@@ -4291,7 +4291,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "X11_xcb_xkb_LIB-NOTFOUND"
+			"value" : "/usr/lib/x86_64-linux-gnu/libxcb-xkb.so"
 		},
 		{
 			"name" : "X11_xcb_xtest_INCLUDE_PATH",
@@ -4307,7 +4307,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "X11_xcb_xtest_INCLUDE_PATH-NOTFOUND"
+			"value" : "/usr/include"
 		},
 		{
 			"name" : "X11_xcb_xtest_LIB",
@@ -4323,7 +4323,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "X11_xcb_xtest_LIB-NOTFOUND"
+			"value" : "/usr/lib/x86_64-linux-gnu/libxcb-xtest.so"
 		},
 		{
 			"name" : "X11_xkbcommon_INCLUDE_PATH",
@@ -4339,7 +4339,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "X11_xkbcommon_INCLUDE_PATH-NOTFOUND"
+			"value" : "/usr/include"
 		},
 		{
 			"name" : "X11_xkbcommon_LIB",
@@ -4355,7 +4355,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "X11_xkbcommon_LIB-NOTFOUND"
+			"value" : "/usr/lib/x86_64-linux-gnu/libxkbcommon.so"
 		},
 		{
 			"name" : "X11_xkbcommon_X11_INCLUDE_PATH",
@@ -4371,7 +4371,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "X11_xkbcommon_X11_INCLUDE_PATH-NOTFOUND"
+			"value" : "/usr/include"
 		},
 		{
 			"name" : "X11_xkbcommon_X11_LIB",
@@ -4387,7 +4387,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "X11_xkbcommon_X11_LIB-NOTFOUND"
+			"value" : "/usr/lib/x86_64-linux-gnu/libxkbcommon-x11.so"
 		},
 		{
 			"name" : "X11_xkbfile_INCLUDE_PATH",
@@ -4420,6 +4420,54 @@
 			],
 			"type" : "FILEPATH",
 			"value" : "X11_xkbfile_LIB-NOTFOUND"
+		},
+		{
+			"name" : "XercesC_INCLUDE_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Xerces-C++ include directory"
+				}
+			],
+			"type" : "PATH",
+			"value" : "/usr/include"
+		},
+		{
+			"name" : "XercesC_LIBRARY_DEBUG",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Xerces-C++ libraries (debug)"
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "XercesC_LIBRARY_DEBUG-NOTFOUND"
+		},
+		{
+			"name" : "XercesC_LIBRARY_RELEASE",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Xerces-C++ libraries (release)"
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "/usr/lib/x86_64-linux-gnu/libxerces-c.so"
 		},
 		{
 			"name" : "_CMAKE_LINKER_PUSHPOP_STATE_SUPPORTED",

@@ -81,6 +81,22 @@ int main(int argc, char** argv)
     // batch mode
     G4String command = "/control/execute ";
     G4String fileName = argv[1];
+
+    G4String n = "3000000";
+    G4String l = "225";
+    G4String seed = "57";
+    G4String output_name = "data.root";
+
+    if (argc >= 3) n = argv[2];
+    if (argc >= 4) l = argv[3];
+    if (argc >= 5) seed = argv[4];
+    if (argc >= 6) output_name = argv[5];
+
+    UImanager->ApplyCommand("/control/alias n " + n);
+    UImanager->ApplyCommand("/control/alias l " + l);
+    UImanager->ApplyCommand("/control/alias seed " + seed);
+    UImanager->ApplyCommand("/control/alias output_name " + output_name);
+
     UImanager->ApplyCommand(command+fileName);
   }
   else {
@@ -111,7 +127,3 @@ int main(int argc, char** argv)
 // /gps/position -5.0 0.0 5.0 m
 // /gps/direction 1.0 0.0 -0.5
 // /gps/energy 100 keV
-
-// Run action opens file, creates ntuples, closes file for each event
-// Event action initialises scint photons for events, takes energy for "gun" gammas and fills ntuples for photons and histos
-// Stepping action analyses events, fills the rest of ntuples and gives logic what to fill ntuples for scint photons and histos with

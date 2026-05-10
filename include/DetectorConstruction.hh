@@ -6,8 +6,6 @@
 #include "G4VSensitiveDetector.hh"
 #include "G4SystemOfUnits.hh"
 
-#include "DetectorMessenger.hh"
-
 #include "G4RunManager.hh"
 
 class G4VPhysicalVolume;
@@ -22,25 +20,35 @@ class DetectorConstruction : public G4VUserDetectorConstruction
      G4VPhysicalVolume* Construct();
      virtual DetectorMessenger* GetMessenger() {return fDetectorMessenger;}
 
-     void SetOilLevel(G4double val)
-     {
-        fOilLevel = val;
-        G4RunManager::GetRunManager()->GeometryHasBeenModified();
-     }
+     void SetWaterLevel(G4double);
+     void SetWaterDensity(G4double);
+     void SetMeltLevel(G4double);
 
-     void SetFoamLevel(G4double val)
+     G4double GetWaterLevel() const {return fWaterLevel;}
+     G4double GetWaterDensity() const {return fWaterDensity;}
+     G4double GetMeltLevel() const {return fMeltLevel;}
+
+     /*void SetWaterLevel(G4double val)
      {
-        fFoamLevel = val;
-        G4RunManager::GetRunManager()->GeometryHasBeenModified();
+         fWaterLevel = val;
+         G4RunManager::GetRunManager()->GeometryHasBeenModified();
      }
+     G4double GetWaterLevel() {return fWaterLevel;}
+
+     void SetWaterDensity(G4double val)
+     {
+         fWaterDensity = val;
+         G4RunManager::GetRunManager()->PhysicsHasBeenModified();
+     }
+     G4double GetWaterDensity() {return fWaterDensity;}*/
 
   private:
 
     DetectorMessenger *fDetectorMessenger;
-    G4double fOilLevel;
-    G4double fFoamLevel;
+    G4double fWaterLevel;
+    G4double fWaterDensity;
+    G4double fMeltLevel;
 };
-
 
 #endif
 

@@ -1,0 +1,18 @@
+#/gps/particle ion
+#/gps/ion 27 60 0 0
+#/gps/position -75 300 98 mm
+#/gps/energy 0 eV
+
+/gps/particle gamma
+/gps/position -75 300 98 mm
+/gps/direction 0 0 1
+/gps/energy 1.33 MeV
+
+/process/inactivate Cerenkov
+/random/setSeeds 55 55
+/file/name /home/maxwell/PyCharm/Python_projects/Level_gauge_data/Shit_test_100.root
+/run/initialize
+/process/had/rdm/thresholdForVeryLongDecayTime 1.0e+60 year
+/melt/level 400 mm
+/run/reinitializeGeometry
+/run/beamOn 100

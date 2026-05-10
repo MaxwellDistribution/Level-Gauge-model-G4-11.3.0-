@@ -16,16 +16,21 @@ class DetectorMessenger : public G4UImessenger
   public:
     DetectorMessenger(DetectorConstruction *detector);
     virtual ~DetectorMessenger();
+
     void SetNewValue(G4UIcommand*, G4String);
 
   private:
 
     DetectorConstruction* fDetectorConstruction;
-    G4UIdirectory* fDirectory;
-    G4UIcmdWithADoubleAndUnit* fOilLevelCmd;
-    G4UIdirectory* fDirectory_Foam;
-    G4UIcmdWithADoubleAndUnit* fFoamLevelCmd;
 
+    G4UIdirectory* fDirectory_water;
+    G4UIcmdWithADoubleAndUnit* fWaterLevelCmd;
+    G4UIcmdWithADoubleAndUnit* fWaterDensityCmd;
+
+    G4UIdirectory* fDirectory_melt;
+    G4UIcmdWithADoubleAndUnit* fMeltLevelCmd;
+
+    //G4UIdirectory* fDirectory_density;
 };
 
 #endif

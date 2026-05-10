@@ -1,6 +1,6 @@
 #----------------------------------------------------------------------------
 # Setup the project
-cmake_minimum_required(VERSION 2.6 FATAL_ERROR)
+cmake_minimum_required(VERSION 3.6 FATAL_ERROR)
 project(main)
 
 #----------------------------------------------------------------------------
@@ -29,6 +29,11 @@ include_directories(${PROJECT_SOURCE_DIR}/include)
 #
 file(GLOB sources ${PROJECT_SOURCE_DIR}/src/*.cc)
 file(GLOB headers ${PROJECT_SOURCE_DIR}/include/*.hh)
+file(COPY ${PROJECT_SOURCE_DIR}/geometry/Detector_stand_ascii.stl DESTINATION ${CMAKE_BINARY_DIR}/)
+file(COPY ${PROJECT_SOURCE_DIR}/geometry/Side_imitation_ascii.stl DESTINATION ${CMAKE_BINARY_DIR}/)
+file(COPY ${PROJECT_SOURCE_DIR}/geometry/Detector_holder_ascii.stl DESTINATION ${CMAKE_BINARY_DIR}/)
+file(COPY ${PROJECT_SOURCE_DIR}/geometry/Source_ascii.stl DESTINATION ${CMAKE_BINARY_DIR}/)
+
 
 #----------------------------------------------------------------------------
 # Find ROOT package and its components
@@ -71,7 +76,23 @@ set(SCRIPTS
   init_vis.mac
   run1.mac
   run0.mac
+  runtest0.mac
   runtest.mac
+  runtest1.mac
+  runtest2.mac
+  runtest3.mac
+  runtest4.mac
+  lineartest.mac
+  lineartest1.mac
+  lineartest2.mac
+  lineartestsimplified.mac
+  lineartestsimplified1.mac
+  lineartestsimplified2.mac
+  lineartestsimplified01.mac
+  lineartestsimplified02.mac
+  lineartestsimplified03.mac
+  linearflux35.mac
+  linearflux34.mac
   )
 
 foreach(_script ${SCRIPTS})

@@ -358,17 +358,6 @@ CMakeFiles/main.dir/src/DetectorConstruction.cc.o: \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4SensitiveVolumeList.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VSDFilter.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4SystemOfUnits.hh \
- /home/maxwell/Geant4Projects/LevelGauge/include/DetectorMessenger.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UImessenger.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIdirectory.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIcommand.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ApplicationState.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIparameter.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIdirectory.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIcmdWithAnInteger.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIcmdWithADouble.hh \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIcmdWithADoubleAndUnit.hh \
- /home/maxwell/Geant4Projects/LevelGauge/include/DetectorConstruction.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4RunManager.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Event.hh \
  /usr/include/c++/12/set /usr/include/c++/12/bits/stl_set.h \
@@ -492,6 +481,10 @@ CMakeFiles/main.dir/src/DetectorConstruction.cc.o: \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/trkgdefs.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4TrackingMessenger.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UImessenger.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIdirectory.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIcommand.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ApplicationState.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIparameter.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UserTrackingAction.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4RunManagerKernel.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/rundefs.hh \
@@ -517,6 +510,8 @@ CMakeFiles/main.dir/src/DetectorConstruction.cc.o: \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Box.icc \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Tubs.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Tubs.icc \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Cons.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Cons.icc \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Polycone.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VCSGfaceted.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4PolyconeSide.hh \
@@ -548,4 +543,40 @@ CMakeFiles/main.dir/src/DetectorConstruction.cc.o: \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4OpticalSurface.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Physics2DVector.hh \
  /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Physics2DVector.icc \
- /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4SurfaceProperty.hh
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4SurfaceProperty.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UnionSolid.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4BooleanSolid.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4DisplacedSolid.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VBooleanProcessor.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4BooleanSolid.icc \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4SubtractionSolid.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ExtrudedSolid.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4TessellatedSolid.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Voxelizer.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4SurfBits.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Box.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4VFacet.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/windefs.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Voxelizer.icc \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4ExtrudedSolid.icc \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4CutTubs.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4CutTubs.icc \
+ /home/maxwell/Geant4Projects/LevelGauge/include/DetectorMessenger.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UImessenger.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIdirectory.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIcmdWithAnInteger.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIcmdWithADouble.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIcmdWithADoubleAndUnit.hh \
+ /home/maxwell/Geant4Projects/LevelGauge/include/DetectorConstruction.hh \
+ /home/maxwell/Geant4Projects/LevelGauge/include/CADMesh.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4String.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4TriangularFacet.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4AssemblyVolume.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4AssemblyTriplet.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4AssemblyTriplet.icc \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4AssemblyVolume.icc \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4TessellatedSolid.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4Tet.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/G4UIcommand.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/globals.hh \
+ /home/maxwell/Geant4/geant4-v11.3.0-install/include/Geant4/Randomize.hh

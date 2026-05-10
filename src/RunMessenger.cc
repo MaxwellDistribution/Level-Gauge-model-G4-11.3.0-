@@ -34,7 +34,7 @@ G4String RunMessenger::GetCurrentValue(G4UIcommand* command)
 {
   G4String name;
 
-  if (command == fileName) 
+  if (command == fileName)  
   {
     name = fileName->ConvertToString(runAction->GetFileName());
   }

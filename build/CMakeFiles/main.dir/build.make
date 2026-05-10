@@ -233,6 +233,7 @@ main: /home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4modeling.so
 main: /home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4interfaces.so
 main: /home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4mctruth.so
 main: /home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4geomtext.so
+main: /home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4gdml.so
 main: /home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4error_propagation.so
 main: /home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4readout.so
 main: /home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4physicslists.so
@@ -270,6 +271,7 @@ main: /home/maxwell/CERN_Root/root/lib/libGui.so
 main: /usr/lib/x86_64-linux-gnu/libQt5Widgets.so.5.15.8
 main: /usr/lib/x86_64-linux-gnu/libQt5Gui.so.5.15.8
 main: /usr/lib/x86_64-linux-gnu/libQt5Core.so.5.15.8
+main: /usr/lib/x86_64-linux-gnu/libxerces-c.so
 main: /home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4analysis.so
 main: /usr/lib/x86_64-linux-gnu/libexpat.so
 main: /home/maxwell/Geant4/geant4-v11.3.0-install/lib/libG4zlib.so

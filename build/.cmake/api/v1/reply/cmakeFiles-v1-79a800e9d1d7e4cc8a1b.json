@@ -225,6 +225,26 @@
 			"path" : "/home/maxwell/Geant4/geant4-v11.3.0-install/lib/cmake/Geant4/PTL/PTLTargets-release.cmake"
 		},
 		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.25/Modules/FindXercesC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.25/Modules/SelectLibraryConfigurations.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.25/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.25/Modules/FindPackageMessage.cmake"
+		},
+		{
 			"isExternal" : true,
 			"path" : "/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigVersion.cmake"
 		},
@@ -585,7 +605,55 @@
 			"path" : "run0.mac"
 		},
 		{
+			"path" : "runtest0.mac"
+		},
+		{
 			"path" : "runtest.mac"
+		},
+		{
+			"path" : "runtest1.mac"
+		},
+		{
+			"path" : "runtest2.mac"
+		},
+		{
+			"path" : "runtest3.mac"
+		},
+		{
+			"path" : "runtest4.mac"
+		},
+		{
+			"path" : "lineartest.mac"
+		},
+		{
+			"path" : "lineartest1.mac"
+		},
+		{
+			"path" : "lineartest2.mac"
+		},
+		{
+			"path" : "lineartestsimplified.mac"
+		},
+		{
+			"path" : "lineartestsimplified1.mac"
+		},
+		{
+			"path" : "lineartestsimplified2.mac"
+		},
+		{
+			"path" : "lineartestsimplified01.mac"
+		},
+		{
+			"path" : "lineartestsimplified02.mac"
+		},
+		{
+			"path" : "lineartestsimplified03.mac"
+		},
+		{
+			"path" : "linearflux35.mac"
+		},
+		{
+			"path" : "linearflux34.mac"
 		}
 	],
 	"kind" : "cmakeFiles",

@@ -1,0 +1,368 @@
+#1
+/gps/source/intensity 1.0
+/gps/particle gamma
+/gps/position 123.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#2
+/gps/source/add 0.0066
+/gps/particle gamma
+/gps/position 116.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#3
+/gps/source/add 0.006
+/gps/particle gamma
+/gps/position 109.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#4
+/gps/source/add 0.011
+/gps/particle gamma
+/gps/position 102.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#5
+/gps/source/add 0.0101
+/gps/particle gamma
+/gps/position 95.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#6
+/gps/source/add 0.0233
+/gps/particle gamma
+/gps/position 88.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#7
+/gps/source/add 0.0215
+/gps/particle gamma
+/gps/position 81.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#8
+/gps/source/add 0.0237
+/gps/particle gamma
+/gps/position 74.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#9
+/gps/source/add 0.0365
+/gps/particle gamma
+/gps/position 67.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#10
+/gps/source/add 0.0337
+/gps/particle gamma
+/gps/position 60.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#11
+/gps/source/add 0.0312
+/gps/particle gamma
+/gps/position 53.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#12
+/gps/source/add 0.0289
+/gps/particle gamma
+/gps/position 46.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#13
+/gps/source/add 0.0268
+/gps/particle gamma
+/gps/position 39.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#14
+/gps/source/add 0.0249
+/gps/particle gamma
+/gps/position 32.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#15
+/gps/source/add 0.0232
+/gps/particle gamma
+/gps/position 25.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#16
+/gps/source/add 0.0217
+/gps/particle gamma
+/gps/position 18.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#17
+/gps/source/add 0.0204
+/gps/particle gamma
+/gps/position 11.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#18
+/gps/source/add 0.0191
+/gps/particle gamma
+/gps/position 4.65 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#19
+/gps/source/add 0.018
+/gps/particle gamma
+/gps/position -2.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#20
+/gps/source/add 0.0171
+/gps/particle gamma
+/gps/position -9.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#21
+/gps/source/add 0.0162
+/gps/particle gamma
+/gps/position -16.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#22
+/gps/source/add 0.0154
+/gps/particle gamma
+/gps/position -23.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#23
+/gps/source/add 0.0148
+/gps/particle gamma
+/gps/position -30.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#24
+/gps/source/add 0.0142
+/gps/particle gamma
+/gps/position -37.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#25
+/gps/source/add 0.0137
+/gps/particle gamma
+/gps/position -44.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#26
+/gps/source/add 0.0006
+/gps/particle gamma
+/gps/position -51.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#27
+/gps/source/add 0.0129
+/gps/particle gamma
+/gps/position -58.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#28
+/gps/source/add 0.0126
+/gps/particle gamma
+/gps/position -65.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#29
+/gps/source/add 0.0124
+/gps/particle gamma
+/gps/position -72.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#30
+/gps/source/add 0.0122
+/gps/particle gamma
+/gps/position -79.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#31
+/gps/source/add 0.0121
+/gps/particle gamma
+/gps/position -86.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#32
+/gps/source/add 0.0121
+/gps/particle gamma
+/gps/position -93.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#33
+/gps/source/add 0.0121
+/gps/particle gamma
+/gps/position -100.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#34
+/gps/source/add 0.0121
+/gps/particle gamma
+/gps/position -107.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+#35
+# was 0.0123
+# was 0.5123
+# was 0.2623
+/gps/source/add 0.1523
+/gps/particle gamma
+/gps/position -114.35 299.47 -148.5 mm
+/gps/direction 0.0 0.0 1.0
+/gps/ang/type iso
+/gps/ang/maxtheta 180 degree
+/gps/ang/mintheta 130 degree
+/gps/energy 1.22 MeV
+
+/process/inactivate Cerenkov
+/random/setSeeds 76 76
+/file/name /home/maxwell/PyCharm/Python_projects/Level_gauge_data/3/Linear_test_1000000_100.root
+/run/initialize
+/melt/level 100 mm
+/run/reinitializeGeometry
+/run/beamOn 1000000
+
+/process/inactivate Cerenkov
+/random/setSeeds 76 76
+/file/name /home/maxwell/PyCharm/Python_projects/Level_gauge_data/3/Linear_test_1000000_50.root
+/run/initialize
+/melt/level 50 mm
+/run/reinitializeGeometry
+/run/beamOn 1000000
